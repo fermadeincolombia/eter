@@ -18,14 +18,14 @@ Every experiment follows the same discipline:
 4. The code is **frozen with sha256 hashes**, then the reserved exam seeds are opened, once.
 5. The verdict is the one the rule gives. **Failures are published too.**
 
-## Results so far (real data, MIMII industrial sounds, 16 machines)
+## Results so far (real data: MIMII industrial sounds, 16 machines; ÉTER-18 also DCASE 2021 unseen machines)
 
 | Experiment | Question | Official verdict |
 |---|---|---|
 | ÉTER-16 | Can a learned coordinator pick the right "ear" per machine? (4 machines) | **Not executable**: too few machines to learn from. Exam not opened. |
 | ÉTER-16b | Same, with all 16 MIMII machines at 6 dB | **None.** The coordinator was worse than always using the Transformer (−1.6 AUC, 95% CI −2.1 to −1.0). |
 | ÉTER-17 | A bank of 32 learned, coupled oscillators **inside** a same-size Transformer | **None** (2 of 8 rules failed). But on the held-out exam the resonant Transformer beat the plain Transformer by **+2.8 AUC (95% CI 1.7 to 4.0)**, beat a wider Transformer of the same size (+2.9) and a placebo (+4.1); **+5.0 on the hardest machines**. It failed because one valve dropped 5.9 points (limit 5) and it cost 2.34× (limit 2×). Coupling and learning the oscillators did **not** help. |
-| ÉTER-18 | Simpler and faster: 32 **uncoupled** oscillators computed exactly by FFT, with a gate that starts at 0; tested also on **machines never seen** (DCASE 2021 gearbox and ToyTrain) | **Rule and code published; exam not run yet.** |
+| ÉTER-18 | Simpler and faster: 32 **uncoupled** oscillators computed exactly by FFT, with a gate that starts at 0; tested also on **machines never seen** (DCASE 2021 gearbox and ToyTrain) | **"Fast resonant memory that hears better (on MIMII)"**: rules 1–5 PASS. On MIMII (seeds 301–305) it beat the Transformer by **+3.0 AUC (95% CI 2.4 to 3.5)**, a wider Transformer of the same size by +3.2 (CI 2.4 to 4.0) and the placebo by +4.0; **+5.2 on the hard machines**; worst machine −4.3 (limit −5); cost 1.17× (limit 2×). **Rule 6 FAILED: on machines never seen (DCASE gearbox/ToyTrain) only +1.1 (CI −0.1 to 2.2).** Rule 7 failed too: frozen random oscillators did as well as learned ones (+0.2). |
 
 Full rules and results: [`experimentos/`](experimentos/). Code: [`codigo/`](codigo/).
 

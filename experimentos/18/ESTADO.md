@@ -5,8 +5,10 @@
 - Pruebas obligatorias (en Azure, 6 dic): tamaños PASA · FFT = paso a paso, error 5,94e-8 (< 1e-4) PASA ·
   causalidad 0,0 PASA · estabilidad (1.000 bancos × 10.000 pasos) PASA.
 - **Validación hecha** (semillas 0 y 1, solo conjunto A): ver `resultado-validacion.md`. Veredicto de validación: NINGUNO.
-- **Examen (semillas 301–305, conjuntos A y B a la vez): NO abierto todavía.** Se corre una sola vez, con el código
-  congelado (sha256 abajo). Este archivo se publica ANTES del examen: la fecha del repositorio es la prueba pública.
+- Examen (semillas 301–305, conjuntos A y B a la vez): esta sección se publicó ANTES del examen (commit c9e5b76).
+- **Examen HECHO el 6 dic 2026** con el código congelado (huellas iguales a las de abajo). Ver `resultado-examen.md`.
+  Veredicto oficial: **"Memoria resonante rápida que escucha mejor (en MIMII)"** (reglas 1–5 pasan).
+  **La regla 6 (máquinas nunca vistas) FALLÓ** (+1,1, IC −0,1 a 2,2) y la 7 también (+0,2).
 
 Huellas sha256 del código que se congela:
 - eter16.py c6c9eedba7506b52140878b70843f97fcdb0dbcad31bd88b80396e0e0403b652
