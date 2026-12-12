@@ -24,4 +24,4 @@ Guardado: salida19_examen.json. Todo resultado se publica completo (A.11).
 - En máquinas nuevas (B y C) todos los modelos quedan entre 53,6 y 56,9 de AUC ×100: poco por encima del azar (50).
 - En MIMII (A, máquinas conocidas) F es el mejor (85,5), como en la validación, pero A no decide.
 - Veredicto 2: R4 y R5 pasan (F tarda 13,5 ms, igual que los demás); R6 falla en los dos sorteos.
-- Pendiente: subir `salida19_examen.json` completo.
+- Salida completa: `salida19_examen.json` (copiada textual de lab18 el 11 dic 2026).
