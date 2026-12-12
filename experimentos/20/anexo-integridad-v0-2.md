@@ -1,4 +1,6 @@
-# ÉTER-20 — Anexo de integridad experimental y elegibilidad de bancos, v0.1 (BORRADOR, 11 dic 2026)
+# ÉTER-20 — Anexo de integridad experimental y elegibilidad de bancos, v0.2 (BORRADOR, 11 dic 2026)
+v0.2: agrega controles 9–12, opción B de información, definiciones operativas y límites (auditoría del teatrero,
+aprobación metodológica CONDICIONADA: no hay código de modelos hasta cerrar elegibilidad y publicar la regla).
 NO es la regla. Recoge la auditoría del teatrero (8 amenazas) y propuestas para decidir. La regla se escribe, se audita
 y se publica (con sha256) ANTES de escribir el código de modelos. Lo único que corre antes es `bajar20.py`
 (descarga e inventario de fuentes: no entrena, no evalúa).
@@ -35,6 +37,32 @@ dominio: sensor, muestreo, Nyquist, ancho de banda documentado, RPM, carga, tipo
    banco); prohibida la AUC global mezclando bancos; publicar prevalencias; ningún nombre de archivo, carpeta o
    metadato administrativo llega al modelo. Secundaria: PR-AUC.
 
+9. Independencia de procedencia: inventario de identificadores de rodamiento y de registro, procedencia del equipo,
+   duplicados y republicaciones; sha256 de cada archivo original (manifiesto20.json). Ningún registro original,
+   duplicado, fragmento o versión transformada en más de un banco o partición. El hash solo ve duplicados exactos:
+   se revisa además metadato y procedencia documental.
+10. Información equivalente (OPCIÓN B): F, A y T reciben la MISMA vibración y la MISMA RPM. La geometría solo sirve para
+   construir las cuerdas de F; no entra como característica a ningún modelo. Se declara que F lleva conocimiento físico
+   como sesgo de diseño.
+11. Control A: varias realizaciones con semillas congeladas antes; distribución espectral comparable a F; zona de
+   exclusión (tolerancia fijada en la regla) alrededor de BPFO/BPFI/BSF/FTF y armónicos; misma disponibilidad
+   espectral que F en cada banco (ninguna frecuencia de A fuera del ancho de banda del sensor); se reportan TODAS las
+   realizaciones, sin escoger después.
+12. Interpretación con pocos bancos: resultado principal = promedio macro de F−T por banco; secundario F−A; todas las
+   diferencias individuales; las rotaciones no son réplicas; si hay bootstrap, que respete la dependencia (de
+   preferencia repitiendo el procedimiento completo). Se publica aunque el IC sea demasiado ancho para decidir.
+
+## Definiciones operativas
+- Superar: diferencia positiva del promedio macro de AUC (con el criterio de IC fijado en la regla). Ganar en un solo
+  banco NO es éxito.
+- Generalizar: resultado en bancos completos no usados ni en entrenamiento ni en selección.
+- Misma familia: rodamientos rígidos de bolas de una hilera, geometría documentada, elegibilidad fijada antes.
+
+## Límites de generalización externa
+La conclusión vale para la población observada: bancos EXPERIMENTALES elegibles de rodamientos rígidos de bolas de una
+hilera, en sus condiciones documentadas. No se extrapola a toda la maquinaria industrial. Si quedan 4 bancos válidos
+y no 9, se trabaja con 4: no se rellena con datos que no cumplen.
+
 ## Estadística
 AUC por banco; diferencia pareada F−T y F−A por banco; resultados individuales; IC con el banco como unidad; dispersión
 entre bancos; conteo de bancos positivos, negativos y prácticamente nulos (margen fijado antes). Un método de IC
@@ -52,7 +80,7 @@ principal; análisis aparte. Se decide con las fichas en la mano, antes de ver d
 | Paderborn | 6203 (verificar n, d, D) | medida | 64 kHz | CC BY-NC 4.0 | directa | pendiente |
 | CWRU | 6205-2RS JEM (verificar) | en archivo | 12/48 kHz | sin texto de licencia (verificar) | directa | pendiente |
 | XJTU-SY | UER204: 8, 7,92 mm, 34,55 mm, 0° | condición | 25,6 kHz | verificar | corrida a falla | pendiente |
-| IMS | ZA-2115 doble hilera | 2000 rpm | 20 kHz | Gobierno EE. UU. | corrida a falla | pendiente |
+| IMS | ZA-2115 doble hilera | 2000 rpm | 20 kHz | Gobierno EE. UU. | corrida a falla | fuera de la familia principal |
 | MFPT | NICE: 8, 0,235", 1,245", 0° | 25 Hz eje | 97,6/48,8 kHz | verificar | directa | pendiente |
-| PRONOSTIA | verificar | condición | 25,6 kHz | verificar | corrida a falla | pendiente |
+| PRONOSTIA | verificar | condición | 25,6 kHz | verificar | corrida a falla | fuera de la principal hasta resolver |
 | Ottawa, HUST, JNU | verificar | verificar | verificar | verificar | verificar | candidatos |
