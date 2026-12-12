@@ -34,3 +34,7 @@ Tiempo de entrenamiento por corrida: C y C ancho 2–3 min; F, L, N y D-P ≈ 2,
 
 Por la regla (§10), estos números NO cambian nada: ni hiperparámetros, ni modelos, ni umbrales. Lo que decide es el
 examen en C (DCASE 2023), con 10 semillas y 2 sorteos.
+
+## Examen: puntajes cerrados (11 dic 2026), ANTES de leer etiquetas
+sha256 de `puntajes19.json`: `cb616250ae37ab6eaeaf799d03db09b4b3736a4f49392248e36ed8b88523e169`
+(ver `puntajes19-sha256.md`). La evaluación se corre después de este commit, una sola vez.
