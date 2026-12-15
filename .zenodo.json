@@ -1,0 +1,36 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Resonant Memory Integrated into a Transformer for Industrial Anomalous Sound Detection: Observed Improvement on Known Machines and No Demonstrated Superiority on Unseen Machines",
+  "creators": [
+    {
+      "name": "López Tuberquia, Edwin Fernando",
+      "affiliation": "ÉTER Laboratory / Repuestify S.A.S, Medellín, Colombia",
+      "orcid": "0009-0000-9436-1103"
+    }
+  ],
+  "description": "<p>Four pre-registered experimental stages of the ÉTER Laboratory (ÉTER-16/16b to ÉTER-19) testing whether a small resonant memory (32 uncoupled second-order linear oscillators, computed exactly via FFT) helps a Transformer detect machine faults from sound. On known machines (MIMII, 16 units) the resonant memory outperformed an equally sized Transformer with confidence intervals excluding zero (ÉTER-17: +2.8 AUC, 95% CI 1.7 to 4.0; ÉTER-18: +3.0, 95% CI 2.4 to 3.5). On unseen machines superiority was not demonstrated (DCASE 2021: +1.1, CI −0.1 to 2.2; DCASE 2023, decisive held-out test of ÉTER-19: +0.21, between-machine CI −1.11 to +1.54; all models 53.6–54.9 AUC). Fixed and learned oscillators were equivalent within a pre-registered ±1 AUC margin. The negative result of ÉTER-19 is published in full.</p><p>Each experiment followed a rule written and reviewed before any code; code was frozen with SHA-256 fingerprints, reserved seeds were opened once, and in ÉTER-19 scores were sealed with a hash before labels were read. This record contains the English manuscript (v1.1) and its Spanish language version (v1.0), together with the laboratory repository (rules, code, manifests, test logs and complete JSON outputs). Audio datasets are not redistributed.</p><p>AI tools were used (ChatGPT for methodological review; Claude for rule drafting, code and manuscript drafting); see §11 of the manuscript.</p>",
+  "keywords": [
+    "anomalous sound detection",
+    "resonant memory",
+    "Transformer",
+    "state-space models",
+    "pre-registration",
+    "negative results",
+    "MIMII",
+    "DCASE",
+    "predictive maintenance",
+    "machine condition monitoring"
+  ],
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "articulo-v1.0",
+  "notes": "Manuscript text: CC BY 4.0. Code in the repository: MIT. Datasets keep their own licenses (MIMII CC BY 4.0; MIMII DUE CC BY-NC-SA 4.0; ToyADMOS2 own license; DCASE 2023 Task 2 most restrictive of the published terms) and are not included.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/fermadeincolombia/eter",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

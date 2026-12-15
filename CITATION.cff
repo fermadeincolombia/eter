@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below."
+title: "ÉTER Laboratory — resonant memory for machine anomalous sound detection"
+authors:
+  - family-names: "López Tuberquia"
+    given-names: "Edwin Fernando"
+    orcid: "https://orcid.org/0009-0000-9436-1103"
+    affiliation: "ÉTER Laboratory / Repuestify S.A.S, Medellín, Colombia"
+repository-code: "https://github.com/fermadeincolombia/eter"
+license: MIT
+version: "articulo-v1.0"
+date-released: "2026-12-15"
+keywords:
+  - anomalous sound detection
+  - resonant memory
+  - pre-registration
+  - negative results
+preferred-citation:
+  type: article
+  title: "Resonant Memory Integrated into a Transformer for Industrial Anomalous Sound Detection: Observed Improvement on Known Machines and No Demonstrated Superiority on Unseen Machines"
+  authors:
+    - family-names: "López Tuberquia"
+      given-names: "Edwin Fernando"
+      orcid: "https://orcid.org/0009-0000-9436-1103"
+  year: 2026
+  status: preprint
+  url: "https://github.com/fermadeincolombia/eter/tree/main/articulo-16-19"
