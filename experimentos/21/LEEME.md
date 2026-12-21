@@ -1,3 +1,11 @@
+Regla ÉTER-21 v0.10 congelada el 21 dic 2026.
+SHA-256 2a0487119c60eee776eeffd3226b6ea584150a087cc89b470bcfe1893fe868d0.
+Enmienda de la v0.8. Incorpora en el §10.2 las condiciones del auditor sobre la v0.9: listas exactas por fase,
+descriptores heredados, procesos secundarios, strace -f como evidencia y registro conservado.
+Reemplaza a la v0.8 como versión normativa. La v0.9 nunca se congeló como norma de examen y se conserva sin cambios,
+igual que la v0.7, la v0.8, sus dictámenes y auditoria21.md.
+Dictamen del auditor sobre la v0.10: pendiente de publicar.
+
 Regla ÉTER-21 v0.9 congelada el 21 dic 2026.
 SHA-256 597d22872ca5ea58446d33ca39466733011c40c1bf2c3e75a7d53fd96ff524a9.
 Enmienda de la v0.8 con un solo cambio de fondo: la barrera de lectura antes del sellado (§10.2) reemplaza al candado
