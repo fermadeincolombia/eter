@@ -1,0 +1,4 @@
+ETER-21 v0.14 - SHA-256 de tabla21.json (regla v0.14, seccion 10.2, punto 6)
+Publicado antes del examen. Fecha: 2026-12-24 (America/Bogota).
+
+34261d5ad727b48507013c9f06cf982e9b9f54fe11324d19fa079c9f1c697051  tabla21.json
