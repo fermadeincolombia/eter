@@ -1,3 +1,8 @@
+Dictamen del Teatrero sobre el punto 16: aplica a la regla ÉTER-21 v0.14
+(SHA-256 de la regla: 75038fb23f4c3b3d6c95e4bee62426eb7418cb54287400e6f1a6ae18749bc74e).
+Así lo confirmó por escrito, como pide el §10.5 de la regla: confirmacion-teatrero-v0-14_cita-SHA.md,
+SHA-256 5dc921daa0527647f3f0178f836a39f99b05dc517628652483b77696ca41b32d.
+
 Confirmación del Teatrero sobre la regla ÉTER-21 v0.14.
 SHA-256 fbad54834456608e5917c310781e64ed929695b372082a05c632b9011226bdf9 (Confirmacion_Teatrero_ETER21.txt).
 Texto literal:
