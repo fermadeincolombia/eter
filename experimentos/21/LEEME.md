@@ -1,3 +1,20 @@
+Confirmación del Teatrero sobre la regla ÉTER-21 v0.14.
+SHA-256 fbad54834456608e5917c310781e64ed929695b372082a05c632b9011226bdf9 (Confirmacion_Teatrero_ETER21.txt).
+Texto literal:
+
+```text
+Confirmación del Teatrero — ÉTER-21
+
+Regla revisada: v0.14
+SHA-256 de la regla: 75038fb23f4c3b3d6c95e4bee62426eb7418cb54287400e6f1a6ae18749bc74e
+
+1. Publicación de auditoria21-b.md: AUTORIZADA tal cual, sin tachar ni modificar sus dos nombres, bajo la condición documentada de que corresponden exclusivamente a clips sanos de aprendizaje, fuera del conjunto de examen y sin puntaje. La regla v0.14 permanece intacta.
+2. Anotación en LEEME.md del SHA-256 de esta confirmación: AUTORIZADA. Registrar el hash indicado abajo y conservar esta confirmación literalmente.
+3. Riesgo para la validez: no identifico un riesgo metodológico adicional si se cumple la condición anterior y la publicación no revela etiquetas, clips reservados ni información del conjunto confirmatorio. La publicación del acta, por sí sola, no modifica datos, modelos, puntajes ni criterios.
+
+Esta autorización se limita a publicar el acta y registrar la confirmación. No autoriza congelar el código, ejecutar el examen ni evaluar resultados; esos pasos conservan sus propias condiciones.
+```
+
 Regla ÉTER-21 v0.10 congelada el 21 dic 2026.
 SHA-256 2a0487119c60eee776eeffd3226b6ea584150a087cc89b470bcfe1893fe868d0.
 Enmienda de la v0.8. Incorpora en el §10.2 las condiciones del auditor sobre la v0.9: listas exactas por fase,
