@@ -1,3 +1,9 @@
+Regla ÉTER-21 v0.15: auditoría del código y archivos previos a la congelación, 25 dic 2026.
+auditoria21-d.md, SHA-256 859a5a2da88673c8dad885b264978cc7a3f380e5d51ba1ad32060805090b2a72.
+sha256_tabla21_v0-15.txt, SHA-256 a209a6b79108a7a6a048e1207b51ea0f0052b7319fe46c083a34d0e4ebb177eb.
+preparado21.json, SHA-256 4749dc8d52434a4ea0604ededed514ada95a146a36225c193702e4fa535d2d0c.
+montajes21.json, SHA-256 9e1ab200d1d83f2d29563d6dbbd4ff10e3c8295ea3941e11f4bb90c1322cfa07.
+
 Regla ÉTER-21 v0.15 publicada el 25 dic 2026. Todavía sin congelar código ni entorno con ella.
 SHA-256 89d0f8cb28fdabe43df4ca3e111cbe3457c0a736c60dd640ce17dc35c35de18c.
 Enmienda de la v0.14 con un solo cambio de fondo: el tope del §9 pasa de USD 25 a USD 35.

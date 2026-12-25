@@ -1,0 +1,11 @@
+{
+ "librerias": {
+  "/home/edwin/venv18": "652bbd5de565cd11ab1a14c50b26aa99f08664b8142558e7b01d3fdb9890f0ee"
+ },
+ "origenes": [
+  "/home/edwin/lab21/examen21/preparado",
+  "/home/edwin/lab21/examen21/salidas"
+ ],
+ "vitrinas": "/home/edwin/lab21/examen21/vitrinas",
+ "salidas": "/home/edwin/lab21/examen21/salidas"
+}
