@@ -1,3 +1,10 @@
+Regla ÉTER-21 v0.15 publicada el 25 dic 2026. Todavía sin congelar código ni entorno con ella.
+SHA-256 89d0f8cb28fdabe43df4ca3e111cbe3457c0a736c60dd640ce17dc35c35de18c.
+Enmienda de la v0.14 con un solo cambio de fondo: el tope del §9 pasa de USD 25 a USD 35.
+Aprobada por escrito por el Teatrero el 25 dic 2026, citando ese SHA-256: confirmacion-teatrero-v0-15.md (texto literal),
+SHA-256 db50405ed21425a438c7eb34c262e0fc11923849f278f8b28d0971cacb7ab5a9.
+Reemplaza a la v0.14 como versión normativa. La v0.14, sus actas y su congelado del 24 dic 2026 se conservan sin cambios.
+
 Dictamen del Teatrero sobre el punto 16: aplica a la regla ÉTER-21 v0.14
 (SHA-256 de la regla: 75038fb23f4c3b3d6c95e4bee62426eb7418cb54287400e6f1a6ae18749bc74e).
 Así lo confirmó por escrito, como pide el §10.5 de la regla: confirmacion-teatrero-v0-14_cita-SHA.md,
