@@ -1,3 +1,8 @@
+Regla ÉTER-21 v0.15: SHA-256 de los puntajes sellados del examen, 26 dic 2026. Sin evaluar.
+puntajes21.json, SHA-256 9236a695253fe66f386e8f3d56b53cac8a669be624af13fed04ee9a8c674a691.
+ordenes21-sha256.json, SHA-256 8e4ad276623489a8f9c1dbc0f2725533ff21649d4348f3cfacff59b678ec7e5b.
+Los dos constan en sha256_puntajes21_v0-15.txt; los archivos no se publican.
+
 Regla ÉTER-21 v0.15: auditoría del código y archivos previos a la congelación, 25 dic 2026.
 auditoria21-d.md, SHA-256 859a5a2da88673c8dad885b264978cc7a3f380e5d51ba1ad32060805090b2a72.
 sha256_tabla21_v0-15.txt, SHA-256 a209a6b79108a7a6a048e1207b51ea0f0052b7319fe46c083a34d0e4ebb177eb.

@@ -1,0 +1,5 @@
+ETER-21 v0.15 - SHA-256 del examen, publicados antes de leer cualquier etiqueta (regla v0.15, seccion 10, paso 8)
+Regla v0.15: SHA-256 89d0f8cb28fdabe43df4ca3e111cbe3457c0a736c60dd640ce17dc35c35de18c
+
+9236a695253fe66f386e8f3d56b53cac8a669be624af13fed04ee9a8c674a691  puntajes21.json
+8e4ad276623489a8f9c1dbc0f2725533ff21649d4348f3cfacff59b678ec7e5b  ordenes21-sha256.json
