@@ -1,0 +1,861 @@
+{
+ "parametros": {
+  "B": {
+   "gradiente": 40432,
+   "ema": 0,
+   "fijos": 64
+  },
+  "C": {
+   "gradiente": 40464,
+   "ema": 36272,
+   "fijos": 64
+  },
+  "CN": {
+   "gradiente": 40464,
+   "ema": 36272,
+   "fijos": 64
+  },
+  "C0": {
+   "gradiente": 40464,
+   "ema": 36272,
+   "fijos": 64
+  },
+  "A": {
+   "gradiente": 40498,
+   "ema": 36306,
+   "fijos": 0
+  }
+ },
+ "comprobacion": {
+  "B T=9": {
+   "formula": [
+    294912,
+    8192
+   ],
+   "conteo": [
+    294912,
+    8192
+   ],
+   "iguales": true
+  },
+  "B T=12": {
+   "formula": [
+    1081344,
+    26624
+   ],
+   "conteo": [
+    1081344,
+    26624
+   ],
+   "iguales": true
+  },
+  "C T=9": {
+   "formula": [
+    585728,
+    15266
+   ],
+   "conteo": [
+    585728,
+    15266
+   ],
+   "iguales": true
+  },
+  "C T=12": {
+   "formula": [
+    2146304,
+    51848
+   ],
+   "conteo": [
+    2146304,
+    51848
+   ],
+   "iguales": true
+  },
+  "A T=9": {
+   "formula": [
+    581632,
+    12482
+   ],
+   "conteo": [
+    581632,
+    12482
+   ],
+   "iguales": true
+  },
+  "A T=12": {
+   "formula": [
+    2326528,
+    46856
+   ],
+   "conteo": [
+    2326528,
+    46856
+   ],
+   "iguales": true
+  }
+ },
+ "clips": {
+  "96000": {
+   "cuadros": 186,
+   "ventanas": 178,
+   "mel": {
+    "MAC": 6106752,
+    "FLOP": 297786
+   },
+   "modelos": {
+    "B": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464,
+        "cabeza_mel": 729088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "sesgo_cabeza": 11392
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 23808,
+        "error_cuadratico": 22784,
+        "puntaje": 34176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 96,
+      "productos_complejos": 16416
+     }
+    },
+    "C": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464,
+        "predictor": 729088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "sesgo_predictor": 17088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "LN0": 68708
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 23808,
+        "error_cuadratico": 22784,
+        "puntaje": 34176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "CN": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464,
+        "predictor": 729088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "sesgo_predictor": 17088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "LN0": 68708
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 23808,
+        "error_cuadratico": 22784,
+        "puntaje": 34176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "C0": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464,
+        "predictor": 729088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "sesgo_predictor": 17088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 380928,
+        "proyeccion": 380928,
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 20414464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 11904,
+        "puerta": 11904,
+        "fichas": 182272,
+        "sesgos_transformer": 615168,
+        "sumas_residuales": 182272,
+        "LN0": 68708
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 23808,
+        "error_cuadratico": 22784,
+        "puntaje": 34176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "A": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 26611712,
+        "predictor": 729088
+       },
+       "FLOP": {
+        "fichas": 91136,
+        "sesgos_transformer": 663584,
+        "sumas_residuales": 182272,
+        "sesgo_predictor": 17088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "qkv": 17498112,
+        "atencion": 1458176,
+        "salida_atencion": 5832704,
+        "capa_interna": 26611712
+       },
+       "FLOP": {
+        "fichas": 91136,
+        "sesgos_transformer": 663584,
+        "sumas_residuales": 182272,
+        "LN0": 68708
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 23808,
+        "error_cuadratico": 22784,
+        "puntaje": 34176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 0,
+      "transformadas": 0,
+      "productos_complejos": 0
+     }
+    }
+   }
+  },
+  "160000": {
+   "cuadros": 311,
+   "ventanas": 303,
+   "mel": {
+    "MAC": 10210752,
+    "FLOP": 497911
+   },
+   "modelos": {
+    "B": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464,
+        "cabeza_mel": 1241088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "sesgo_cabeza": 19392
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 39808,
+        "error_cuadratico": 38784,
+        "puntaje": 58176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 96,
+      "productos_complejos": 16416
+     }
+    },
+    "C": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464,
+        "predictor": 1241088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "sesgo_predictor": 29088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "LN0": 116958
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 39808,
+        "error_cuadratico": 38784,
+        "puntaje": 58176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "CN": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464,
+        "predictor": 1241088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "sesgo_predictor": 29088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "LN0": 116958
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 39808,
+        "error_cuadratico": 38784,
+        "puntaje": 58176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "C0": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464,
+        "predictor": 1241088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "sesgo_predictor": 29088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 636928,
+        "proyeccion": 636928,
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 34750464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 19904,
+        "puerta": 19904,
+        "fichas": 310272,
+        "sesgos_transformer": 1047168,
+        "sumas_residuales": 310272,
+        "LN0": 116958
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 39808,
+        "error_cuadratico": 38784,
+        "puntaje": 58176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 1024,
+      "transformadas": 192,
+      "productos_complejos": 32832
+     }
+    },
+    "A": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 45299712,
+        "predictor": 1241088
+       },
+       "FLOP": {
+        "fichas": 155136,
+        "sesgos_transformer": 1129584,
+        "sumas_residuales": 310272,
+        "sesgo_predictor": 29088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "qkv": 29786112,
+        "atencion": 2482176,
+        "salida_atencion": 9928704,
+        "capa_interna": 45299712
+       },
+       "FLOP": {
+        "fichas": 155136,
+        "sesgos_transformer": 1129584,
+        "sumas_residuales": 310272,
+        "LN0": 116958
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 39808,
+        "error_cuadratico": 38784,
+        "puntaje": 58176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 0,
+      "transformadas": 0,
+      "productos_complejos": 0
+     }
+    }
+   }
+  },
+  "288000": {
+   "cuadros": 561,
+   "ventanas": 553,
+   "mel": {
+    "MAC": 18418752,
+    "FLOP": 898161
+   },
+   "modelos": {
+    "B": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464,
+        "cabeza_mel": 2265088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "sesgo_cabeza": 35392
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 71808,
+        "error_cuadratico": 70784,
+        "puntaje": 106176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 2048,
+      "transformadas": 96,
+      "productos_complejos": 32800
+     }
+    },
+    "C": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464,
+        "predictor": 2265088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "sesgo_predictor": 53088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "LN0": 213458
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 71808,
+        "error_cuadratico": 70784,
+        "puntaje": 106176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 2048,
+      "transformadas": 192,
+      "productos_complejos": 65600
+     }
+    },
+    "CN": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464,
+        "predictor": 2265088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "sesgo_predictor": 53088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "LN0": 213458
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 71808,
+        "error_cuadratico": 70784,
+        "puntaje": 106176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 2048,
+      "transformadas": 192,
+      "productos_complejos": 65600
+     }
+    },
+    "C0": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464,
+        "predictor": 2265088
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "sesgo_predictor": 53088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "entrada_osciladores": 1148928,
+        "proyeccion": 1148928,
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 63422464
+       },
+       "FLOP": {
+        "sesgo_proyeccion": 35904,
+        "puerta": 35904,
+        "fichas": 566272,
+        "sesgos_transformer": 1911168,
+        "sumas_residuales": 566272,
+        "LN0": 213458
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 71808,
+        "error_cuadratico": 70784,
+        "puntaje": 106176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 2048,
+      "transformadas": 192,
+      "productos_complejos": 65600
+     }
+    },
+    "A": {
+     "pasadas": {
+      "theta": {
+       "MAC": {
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 82675712,
+        "predictor": 2265088
+       },
+       "FLOP": {
+        "fichas": 283136,
+        "sesgos_transformer": 2061584,
+        "sumas_residuales": 566272,
+        "sesgo_predictor": 53088
+       }
+      },
+      "xi": {
+       "MAC": {
+        "qkv": 54362112,
+        "atencion": 4530176,
+        "salida_atencion": 18120704,
+        "capa_interna": 82675712
+       },
+       "FLOP": {
+        "fichas": 283136,
+        "sesgos_transformer": 2061584,
+        "sumas_residuales": 566272,
+        "LN0": 213458
+       }
+      },
+      "comun": {
+       "MAC": {},
+       "FLOP": {
+        "normalizar": 71808,
+        "error_cuadratico": 70784,
+        "puntaje": 106176
+       }
+      }
+     },
+     "no_contabilizado": {
+      "largo_fft": 0,
+      "transformadas": 0,
+      "productos_complejos": 0
+     }
+    }
+   }
+  }
+ }
+}

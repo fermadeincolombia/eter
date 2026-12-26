@@ -1,0 +1,3781 @@
+{
+ "regla_sha256": "89d0f8cb28fdabe43df4ca3e111cbe3457c0a736c60dd640ce17dc35c35de18c",
+ "puntajes_sha256": "9236a695253fe66f386e8f3d56b53cac8a669be624af13fed04ee9a8c674a691",
+ "congelado21_sha256": "b2eaa588996f32df7435df169688d5b93e6ab0b16735b8ad4806aaeb575817e9",
+ "evaluar21_sha256": "7e1f6e2cb9c27f451311b2afc122324e83ec6766b2a4f552838364c350b89ef4",
+ "D_confirmatorio": {
+  "etapa": "(a) D, examen confirmatorio",
+  "hora_lectura": "2026-12-26 19:13:36",
+  "puntajes_sha256": "9236a695253fe66f386e8f3d56b53cac8a669be624af13fed04ee9a8c674a691",
+  "regla_sha256": "89d0f8cb28fdabe43df4ca3e111cbe3457c0a736c60dd640ce17dc35c35de18c",
+  "evaluador": {
+   "commit": "b5d17f63769bf4372a5412a7ede1f814c9590047",
+   "archivos_sha256": {
+    "ground_truth_3DPrinter_section_00_test.csv": "06df00935b9787cdb1b26d51a643f3ff479128b3f5056bb077ca5542e39c63a9",
+    "ground_truth_AirCompressor_section_00_test.csv": "b9d04e182bad44585ae8ddf5c3e0a59a4a5da5c632eb5e5e930b4b408276d9a6",
+    "ground_truth_BrushlessMotor_section_00_test.csv": "f4a5e6859029e12054a1ca06d0c4c709d3243b2279e00c428b3caeae6edf72d7",
+    "ground_truth_HairDryer_section_00_test.csv": "b2b43a4a4278b87591a310f88e873f406ee1c343a638c0946eb5efef9db4f0d6",
+    "ground_truth_RoboticArm_section_00_test.csv": "f625dd360ece9b3d16976590b232799236d5a15e109bfa8648b714ce4dfc87e3",
+    "ground_truth_Scanner_section_00_test.csv": "403aa870c8bf2b91d1eaa43a21f051ce154073fa6f82e7b16683cf93a96ccf80",
+    "ground_truth_ToothBrush_section_00_test.csv": "8123ca69f7d821ba843fbb541278f8a1e6ee7fe887bfa80a9ee5fb5818eac0eb",
+    "ground_truth_ToyCircuit_section_00_test.csv": "39bc8108bc4ea16c6d74c4dc6b7739d129ea84e43aae8c5a37ee1c24e1c7a235",
+    "ground_truth_HoveringDrone_section_00_test.csv": "962a69bf714e7eaf2b7c27ac2315ff2a7a53f024afce110f49f120b0eaa3448c"
+   }
+  },
+  "V": [
+   "3DPrinter",
+   "AirCompressor",
+   "BrushlessMotor",
+   "HairDryer",
+   "RoboticArm",
+   "Scanner",
+   "ToothBrush",
+   "ToyCircuit"
+  ],
+  "n": 8,
+  "fuera_de_V": [],
+  "fuera_de_V_texto": {},
+  "corridas_nulas": {},
+  "clips": {
+   "3DPrinter": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "AirCompressor": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "BrushlessMotor": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "HairDryer": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "RoboticArm": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "Scanner": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "ToothBrush": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "ToyCircuit": {
+    "sanos": 50,
+    "anomalos": 50
+   },
+   "HoveringDrone": {
+    "sanos": 50,
+    "anomalos": 50
+   }
+  },
+  "auc_medio": {
+   "B": {
+    "3DPrinter": 53.80799999999999,
+    "AirCompressor": 50.632,
+    "BrushlessMotor": 54.688,
+    "HairDryer": 50.36000000000001,
+    "RoboticArm": 45.952,
+    "Scanner": 59.83200000000001,
+    "ToothBrush": 42.416,
+    "ToyCircuit": 61.88000000000001,
+    "HoveringDrone": 71.86399999999999
+   },
+   "C": {
+    "3DPrinter": 54.472,
+    "AirCompressor": 50.624,
+    "BrushlessMotor": 50.623999999999995,
+    "HairDryer": 47.472,
+    "RoboticArm": 55.67999999999999,
+    "Scanner": 59.751999999999995,
+    "ToothBrush": 40.65599999999999,
+    "ToyCircuit": 58.11999999999999,
+    "HoveringDrone": 74.52000000000001
+   },
+   "CN": {
+    "3DPrinter": 57.2,
+    "AirCompressor": 50.224000000000004,
+    "BrushlessMotor": 52.184000000000005,
+    "HairDryer": 42.656,
+    "RoboticArm": 53.343999999999994,
+    "Scanner": 58.263999999999996,
+    "ToothBrush": 47.29600000000001,
+    "ToyCircuit": 52.160000000000004,
+    "HoveringDrone": 70.104
+   },
+   "A": {
+    "3DPrinter": 50.279999999999994,
+    "AirCompressor": 50.288,
+    "BrushlessMotor": 55.71999999999999,
+    "HairDryer": 42.36,
+    "RoboticArm": 54.903999999999996,
+    "Scanner": 65.368,
+    "ToothBrush": 41.983999999999995,
+    "ToyCircuit": 54.407999999999994,
+    "HoveringDrone": 64.51199999999999
+   },
+   "C0": {
+    "3DPrinter": 52.944,
+    "AirCompressor": 44.736000000000004,
+    "BrushlessMotor": 50.83200000000001,
+    "HairDryer": 47.664,
+    "RoboticArm": 49.15200000000001,
+    "Scanner": 45.559999999999995,
+    "ToothBrush": 55.65599999999999,
+    "ToyCircuit": 48.104,
+    "HoveringDrone": 37.751999999999995
+   }
+  },
+  "auc_por_semilla": {
+   "B": {
+    "3DPrinter": {
+     "411": 49.76,
+     "412": 53.52,
+     "413": 52.92,
+     "414": 59.4,
+     "415": 53.44
+    },
+    "AirCompressor": {
+     "411": 51.64,
+     "412": 50.12,
+     "413": 50.32,
+     "414": 50.56,
+     "415": 50.52
+    },
+    "BrushlessMotor": {
+     "411": 55.12,
+     "412": 54.44,
+     "413": 55.08,
+     "414": 54.32,
+     "415": 54.48
+    },
+    "HairDryer": {
+     "411": 50.24,
+     "412": 49.56,
+     "413": 48.96,
+     "414": 52.64,
+     "415": 50.4
+    },
+    "RoboticArm": {
+     "411": 45.2,
+     "412": 47.8,
+     "413": 46.04,
+     "414": 45.4,
+     "415": 45.32
+    },
+    "Scanner": {
+     "411": 56.96,
+     "412": 53.44,
+     "413": 60.8,
+     "414": 62.92,
+     "415": 65.04
+    },
+    "ToothBrush": {
+     "411": 44.16,
+     "412": 40.56,
+     "413": 42.6,
+     "414": 42.56,
+     "415": 42.2
+    },
+    "ToyCircuit": {
+     "411": 62.64,
+     "412": 61.92,
+     "413": 62.24,
+     "414": 62.28,
+     "415": 60.32
+    },
+    "HoveringDrone": {
+     "411": 72.52,
+     "412": 71.0,
+     "413": 71.68,
+     "414": 72.96,
+     "415": 71.16
+    }
+   },
+   "C": {
+    "3DPrinter": {
+     "411": 57.4,
+     "412": 53.88,
+     "413": 58.32,
+     "414": 56.12,
+     "415": 46.64
+    },
+    "AirCompressor": {
+     "411": 48.08,
+     "412": 52.84,
+     "413": 53.92,
+     "414": 50.96,
+     "415": 47.32
+    },
+    "BrushlessMotor": {
+     "411": 39.08,
+     "412": 59.68,
+     "413": 42.28,
+     "414": 61.8,
+     "415": 50.28
+    },
+    "HairDryer": {
+     "411": 56.56,
+     "412": 41.28,
+     "413": 53.16,
+     "414": 45.56,
+     "415": 40.8
+    },
+    "RoboticArm": {
+     "411": 55.36,
+     "412": 55.4,
+     "413": 57.4,
+     "414": 53.68,
+     "415": 56.56
+    },
+    "Scanner": {
+     "411": 62.32,
+     "412": 56.88,
+     "413": 72.44,
+     "414": 55.6,
+     "415": 51.52
+    },
+    "ToothBrush": {
+     "411": 38.36,
+     "412": 38.12,
+     "413": 43.04,
+     "414": 50.16,
+     "415": 33.6
+    },
+    "ToyCircuit": {
+     "411": 57.48,
+     "412": 57.24,
+     "413": 63.48,
+     "414": 55.88,
+     "415": 56.52
+    },
+    "HoveringDrone": {
+     "411": 70.88,
+     "412": 75.6,
+     "413": 73.08,
+     "414": 75.2,
+     "415": 77.84
+    }
+   },
+   "CN": {
+    "3DPrinter": {
+     "411": 59.44,
+     "412": 56.72,
+     "413": 54.12,
+     "414": 63.84,
+     "415": 51.88
+    },
+    "AirCompressor": {
+     "411": 53.24,
+     "412": 51.08,
+     "413": 52.56,
+     "414": 47.0,
+     "415": 47.24
+    },
+    "BrushlessMotor": {
+     "411": 33.04,
+     "412": 58.24,
+     "413": 60.88,
+     "414": 58.16,
+     "415": 50.6
+    },
+    "HairDryer": {
+     "411": 54.64,
+     "412": 35.68,
+     "413": 42.92,
+     "414": 37.72,
+     "415": 42.32
+    },
+    "RoboticArm": {
+     "411": 52.52,
+     "412": 50.8,
+     "413": 53.84,
+     "414": 52.92,
+     "415": 56.64
+    },
+    "Scanner": {
+     "411": 59.36,
+     "412": 62.0,
+     "413": 61.36,
+     "414": 53.52,
+     "415": 55.08
+    },
+    "ToothBrush": {
+     "411": 37.68,
+     "412": 50.64,
+     "413": 54.28,
+     "414": 52.96,
+     "415": 40.92
+    },
+    "ToyCircuit": {
+     "411": 52.2,
+     "412": 54.52,
+     "413": 48.44,
+     "414": 54.96,
+     "415": 50.68
+    },
+    "HoveringDrone": {
+     "411": 70.04,
+     "412": 84.44,
+     "413": 59.76,
+     "414": 72.2,
+     "415": 64.08
+    }
+   },
+   "A": {
+    "3DPrinter": {
+     "411": 53.64,
+     "412": 53.2,
+     "413": 52.48,
+     "414": 49.28,
+     "415": 42.8
+    },
+    "AirCompressor": {
+     "411": 51.04,
+     "412": 50.36,
+     "413": 49.92,
+     "414": 51.24,
+     "415": 48.88
+    },
+    "BrushlessMotor": {
+     "411": 57.16,
+     "412": 58.56,
+     "413": 47.32,
+     "414": 55.36,
+     "415": 60.2
+    },
+    "HairDryer": {
+     "411": 39.0,
+     "412": 40.6,
+     "413": 43.84,
+     "414": 49.52,
+     "415": 38.84
+    },
+    "RoboticArm": {
+     "411": 51.36,
+     "412": 54.96,
+     "413": 57.68,
+     "414": 56.16,
+     "415": 54.36
+    },
+    "Scanner": {
+     "411": 61.0,
+     "412": 67.2,
+     "413": 64.44,
+     "414": 69.24,
+     "415": 64.96
+    },
+    "ToothBrush": {
+     "411": 51.64,
+     "412": 36.04,
+     "413": 52.6,
+     "414": 32.16,
+     "415": 37.48
+    },
+    "ToyCircuit": {
+     "411": 57.88,
+     "412": 50.16,
+     "413": 51.44,
+     "414": 66.04,
+     "415": 46.52
+    },
+    "HoveringDrone": {
+     "411": 54.16,
+     "412": 62.72,
+     "413": 70.84,
+     "414": 76.56,
+     "415": 58.28
+    }
+   },
+   "C0": {
+    "3DPrinter": {
+     "411": 52.48,
+     "412": 55.2,
+     "413": 56.12,
+     "414": 53.2,
+     "415": 47.72
+    },
+    "AirCompressor": {
+     "411": 37.48,
+     "412": 45.44,
+     "413": 49.84,
+     "414": 46.68,
+     "415": 44.24
+    },
+    "BrushlessMotor": {
+     "411": 52.2,
+     "412": 58.4,
+     "413": 43.08,
+     "414": 35.24,
+     "415": 65.24
+    },
+    "HairDryer": {
+     "411": 55.32,
+     "412": 55.64,
+     "413": 40.84,
+     "414": 46.44,
+     "415": 40.08
+    },
+    "RoboticArm": {
+     "411": 43.72,
+     "412": 45.24,
+     "413": 51.2,
+     "414": 55.52,
+     "415": 50.08
+    },
+    "Scanner": {
+     "411": 44.88,
+     "412": 45.24,
+     "413": 44.64,
+     "414": 47.0,
+     "415": 46.04
+    },
+    "ToothBrush": {
+     "411": 77.2,
+     "412": 56.04,
+     "413": 48.04,
+     "414": 57.8,
+     "415": 39.2
+    },
+    "ToyCircuit": {
+     "411": 54.92,
+     "412": 52.24,
+     "413": 43.6,
+     "414": 43.32,
+     "415": 46.44
+    },
+    "HoveringDrone": {
+     "411": 34.16,
+     "412": 30.12,
+     "413": 64.84,
+     "414": 30.32,
+     "415": 29.32
+    }
+   }
+  },
+  "veredicto": "Resultado inconcluso: el intervalo entre máquinas incluye a la vez ningún efecto (0) y el efecto mínimo exigido (+1), así que estos datos no permiten decidir si predecir en el espacio latente mejora la detección frente a predecir el cuadro mel. R2 y R3 pasan a exploratorias.",
+  "R1": {
+   "comparacion": "C-B",
+   "clasificacion": "INCONCLUSO",
+   "pasa": false,
+   "requisitos": {
+    "media": false,
+    "ic_maquinas": false,
+    "ic_semillas": false,
+    "conteo": false
+   },
+   "exploratoria": false,
+   "entre_maquinas": {
+    "media": -0.27100000000000024,
+    "de": 4.417265734753635,
+    "n": 8,
+    "inf": -3.9639265706520774,
+    "sup": 3.4219265706520767
+   },
+   "por_semilla": {
+    "media": -0.27100000000000024,
+    "de": 2.866268043990303,
+    "n": 5,
+    "inf": -3.8299418394246825,
+    "sup": 3.2879418394246818
+   },
+   "a_favor": 2,
+   "necesarias": 6,
+   "delta_u": {
+    "3DPrinter": 0.664,
+    "AirCompressor": -0.00799999999999983,
+    "BrushlessMotor": -4.063999999999998,
+    "HairDryer": -2.888000000000001,
+    "RoboticArm": 9.728,
+    "Scanner": -0.07999999999999971,
+    "ToothBrush": -1.7600000000000022,
+    "ToyCircuit": -3.7600000000000007
+   },
+   "delta_por_semilla": {
+    "411": -0.13500000000000068,
+    "412": 0.495000000000001,
+    "413": 3.134999999999999,
+    "414": -0.040000000000000924,
+    "415": -4.81
+   }
+  },
+  "R2": {
+   "comparacion": "C-A",
+   "clasificacion": "INCONCLUSO",
+   "pasa": false,
+   "requisitos": {
+    "media": false,
+    "ic_maquinas": false,
+    "ic_semillas": false,
+    "conteo": false
+   },
+   "exploratoria": true,
+   "entre_maquinas": {
+    "media": 0.2609999999999999,
+    "de": 4.0870302176519315,
+    "n": 8,
+    "inf": -3.1558427692898467,
+    "sup": 3.677842769289847
+   },
+   "por_semilla": {
+    "media": 0.26099999999999995,
+    "de": 1.7344682182156,
+    "n": 5,
+    "inf": -1.8926267425869405,
+    "sup": 2.4146267425869405
+   },
+   "a_favor": 5,
+   "necesarias": 6,
+   "delta_u": {
+    "3DPrinter": 4.192,
+    "AirCompressor": 0.33599999999999997,
+    "BrushlessMotor": -5.096000000000001,
+    "HairDryer": 5.111999999999997,
+    "RoboticArm": 0.7760000000000005,
+    "Scanner": -5.615999999999997,
+    "ToothBrush": -1.328,
+    "ToyCircuit": 3.711999999999999
+   },
+   "delta_por_semilla": {
+    "411": -1.0100000000000007,
+    "412": 0.5300000000000002,
+    "413": 3.039999999999999,
+    "414": 0.09499999999999975,
+    "415": -1.3499999999999988
+   }
+  },
+  "R3": {
+   "comparacion": "C-CN",
+   "clasificacion": "INCONCLUSO",
+   "pasa": false,
+   "requisitos": {
+    "media": false,
+    "ic_maquinas": false,
+    "ic_semillas": false,
+    "conteo": false
+   },
+   "exploratoria": true,
+   "entre_maquinas": {
+    "media": 0.5089999999999993,
+    "de": 4.113375951002499,
+    "n": 8,
+    "inf": -2.9298683535666,
+    "sup": 3.947868353566599
+   },
+   "por_semilla": {
+    "media": 0.5089999999999995,
+    "de": 1.478624360681237,
+    "n": 5,
+    "inf": -1.3269546355249502,
+    "sup": 2.344954635524949
+   },
+   "a_favor": 5,
+   "necesarias": 6,
+   "delta_u": {
+    "3DPrinter": -2.728,
+    "AirCompressor": 0.4,
+    "BrushlessMotor": -1.560000000000001,
+    "HairDryer": 4.816,
+    "RoboticArm": 2.3359999999999985,
+    "Scanner": 1.4880000000000009,
+    "ToothBrush": -6.640000000000002,
+    "ToyCircuit": 5.959999999999999
+   },
+   "delta_por_semilla": {
+    "411": 1.5649999999999986,
+    "412": -0.544999999999999,
+    "413": 1.9549999999999983,
+    "414": 1.084999999999999,
+    "415": -1.5149999999999997
+   }
+  },
+  "R4": {
+   "pasa": true,
+   "C_menos_B": {
+    "3DPrinter": 0.6640000000000086,
+    "AirCompressor": -0.007999999999995566,
+    "BrushlessMotor": -4.064000000000007,
+    "HairDryer": -2.8880000000000052,
+    "RoboticArm": 9.727999999999994,
+    "Scanner": -0.0800000000000125,
+    "ToothBrush": -1.7600000000000051,
+    "ToyCircuit": -3.7600000000000193
+   },
+   "unidades_mas_de_5_abajo": []
+  },
+  "R5": {
+   "pasa": true,
+   "cociente": 1.5476272282478276,
+   "max_C_ms": 13.85549800033914,
+   "max_B_ms": 8.952735999628203,
+   "n_C": 180,
+   "n_B": 180,
+   "medicion": {
+    "C": {
+     "n": 180,
+     "max_ms": 13.85549800033914,
+     "mediana_ms": 10.04888699935691,
+     "p90_ms": 12.902859201858517,
+     "max_por_unidad": {
+      "3DPrinter": 13.85549800033914,
+      "AirCompressor": 12.436049997631926,
+      "BrushlessMotor": 10.480460001417669,
+      "HairDryer": 9.254487998987315,
+      "HoveringDrone": 10.39962499999092,
+      "RoboticArm": 10.123107000254095,
+      "Scanner": 12.815762998798164,
+      "ToothBrush": 8.092550000583287,
+      "ToyCircuit": 10.572138999123126
+     },
+     "memoria_pico_mb": 585.82421875,
+     "medible": true
+    },
+    "B": {
+     "n": 180,
+     "max_ms": 8.952735999628203,
+     "mediana_ms": 6.088926500524394,
+     "p90_ms": 8.300510101980763,
+     "max_por_unidad": {
+      "3DPrinter": 8.952735999628203,
+      "AirCompressor": 7.640960000571795,
+      "BrushlessMotor": 6.806187000620412,
+      "HairDryer": 5.6965420008054934,
+      "HoveringDrone": 6.2443530005111825,
+      "RoboticArm": 6.106202999944799,
+      "Scanner": 7.874583996454021,
+      "ToothBrush": 5.014324000512715,
+      "ToyCircuit": 6.298138996498892
+     },
+     "memoria_pico_mb": 582.1796875,
+     "medible": true
+    },
+    "cociente_max_C_sobre_B": 1.5476272282478276
+   }
+  },
+  "R6": {
+   "colapsadas": {
+    "C": 0,
+    "CN": 0,
+    "A": 0
+   },
+   "semillas": {
+    "C": [],
+    "CN": [],
+    "A": []
+   },
+   "rotulo": {},
+   "curvas": {
+    "C_s411": [
+     {
+      "epoca": -1,
+      "de_media": 0.6381914871496392,
+      "rango_efectivo": 43.92419994628977,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.40674424372512485,
+      "rango_efectivo": 26.386861662106067,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.34280881908451505,
+      "rango_efectivo": 18.232482649320563,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.32704512219435566,
+      "rango_efectivo": 15.92158929910848,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.32635339222009285,
+      "rango_efectivo": 15.14238479704168,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.3273863725185298,
+      "rango_efectivo": 14.704489175869162,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.32694869485272093,
+      "rango_efectivo": 14.260518536515919,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.3259169765244833,
+      "rango_efectivo": 13.834225377402962,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.32406278257065574,
+      "rango_efectivo": 13.381849350743746,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.32060336265021494,
+      "rango_efectivo": 12.93582621441591,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.31575776523250215,
+      "rango_efectivo": 12.524484977556712,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.30986046569893777,
+      "rango_efectivo": 12.087989197587833,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.3043785927053494,
+      "rango_efectivo": 11.692626769435492,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.2987061161947873,
+      "rango_efectivo": 11.327588787080593,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.2919854852683307,
+      "rango_efectivo": 10.96448989846811,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.2838799284409974,
+      "rango_efectivo": 10.546948656031038,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.27584282967919516,
+      "rango_efectivo": 10.156102640907442,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.2686441855056577,
+      "rango_efectivo": 9.794540397944267,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.2617908965398006,
+      "rango_efectivo": 9.452004929594649,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.2554707254881615,
+      "rango_efectivo": 9.1376665904521,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.2499308191636067,
+      "rango_efectivo": 8.839975177810363,
+      "colapso": false
+     }
+    ],
+    "C_s412": [
+     {
+      "epoca": -1,
+      "de_media": 0.6791611045504312,
+      "rango_efectivo": 44.210127719945554,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.4741104482064613,
+      "rango_efectivo": 27.84791883270491,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.4066888503863533,
+      "rango_efectivo": 19.46061372298677,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.39855242858199835,
+      "rango_efectivo": 17.011503185750406,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.4071281925182287,
+      "rango_efectivo": 16.50403576790952,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.4224864683292001,
+      "rango_efectivo": 16.602008073413593,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.43822359568949454,
+      "rango_efectivo": 16.53302260193577,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4466414597480699,
+      "rango_efectivo": 16.174262130907852,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.44832519094537326,
+      "rango_efectivo": 15.675349152414721,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.44492464771881,
+      "rango_efectivo": 15.15858323923788,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.4377968872967299,
+      "rango_efectivo": 14.692888496698886,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.43022134740296925,
+      "rango_efectivo": 14.280602559800784,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.42254101993256166,
+      "rango_efectivo": 13.873403492224242,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.4146907027842702,
+      "rango_efectivo": 13.490974833328766,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.4080036835165466,
+      "rango_efectivo": 13.137865123448567,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.40150248023873986,
+      "rango_efectivo": 12.81399985651185,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.396074479562584,
+      "rango_efectivo": 12.497522765698113,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.3908152085867649,
+      "rango_efectivo": 12.221188027721988,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.3867555791372443,
+      "rango_efectivo": 11.969644061913586,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.3824377260136474,
+      "rango_efectivo": 11.714886679537866,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.3771297472689597,
+      "rango_efectivo": 11.478132668793135,
+      "colapso": false
+     }
+    ],
+    "C_s413": [
+     {
+      "epoca": -1,
+      "de_media": 0.6219164467499047,
+      "rango_efectivo": 42.85983724492343,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.38687775468256996,
+      "rango_efectivo": 25.27900877339962,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.3233888086158552,
+      "rango_efectivo": 17.41505476011401,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.3167321928937962,
+      "rango_efectivo": 15.481690737775429,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.3209311378686303,
+      "rango_efectivo": 15.143181309976734,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.3259380721882582,
+      "rango_efectivo": 15.194843142629471,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.3318721566602402,
+      "rango_efectivo": 15.27561589604423,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.3379478713301908,
+      "rango_efectivo": 15.265727749506055,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.3433485558733879,
+      "rango_efectivo": 15.175537743656852,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.3473355886727788,
+      "rango_efectivo": 15.021329495900137,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3489730425003911,
+      "rango_efectivo": 14.870353042288867,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.3480439773326893,
+      "rango_efectivo": 14.640053942265409,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.34458135306083504,
+      "rango_efectivo": 14.360682051785304,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3401576365825547,
+      "rango_efectivo": 14.086240275836035,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.33584068439864284,
+      "rango_efectivo": 13.793519003538034,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3321250308378534,
+      "rango_efectivo": 13.507683679019328,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.3276890183270419,
+      "rango_efectivo": 13.221141183207665,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.3239063578376024,
+      "rango_efectivo": 12.90817332209297,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.32129850589425135,
+      "rango_efectivo": 12.613034433805513,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.3190886000982023,
+      "rango_efectivo": 12.34527231408453,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.3172674588011408,
+      "rango_efectivo": 12.11385580650882,
+      "colapso": false
+     }
+    ],
+    "C_s414": [
+     {
+      "epoca": -1,
+      "de_media": 0.7372154703459137,
+      "rango_efectivo": 45.50659707254736,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.5083332535757354,
+      "rango_efectivo": 29.660646393425182,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.4291377525678098,
+      "rango_efectivo": 21.318754404368985,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.4149378176415227,
+      "rango_efectivo": 18.872640473295196,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.4150094057849165,
+      "rango_efectivo": 18.06503458175428,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.41974508486556916,
+      "rango_efectivo": 17.93302335797961,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.4166185168484814,
+      "rango_efectivo": 17.656551392713542,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.408112341351643,
+      "rango_efectivo": 17.097729528353828,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.3977745150261367,
+      "rango_efectivo": 16.431226008241858,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.3859906771306863,
+      "rango_efectivo": 15.775241638309739,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3738781481215177,
+      "rango_efectivo": 15.096746902044197,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.36179720249325464,
+      "rango_efectivo": 14.429226219579137,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.351133523048209,
+      "rango_efectivo": 13.823388584835138,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.34220795519389746,
+      "rango_efectivo": 13.311821582754096,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.3346817019178895,
+      "rango_efectivo": 12.849333263784986,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3274784769689716,
+      "rango_efectivo": 12.446479639708866,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.31966964796647335,
+      "rango_efectivo": 12.08989750817616,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.3121295484625406,
+      "rango_efectivo": 11.770014360468943,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.30449308294744204,
+      "rango_efectivo": 11.43908406531432,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.29710257755287306,
+      "rango_efectivo": 11.133701580214378,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.28983512367993997,
+      "rango_efectivo": 10.851269540834734,
+      "colapso": false
+     }
+    ],
+    "C_s415": [
+     {
+      "epoca": -1,
+      "de_media": 0.6725889857568031,
+      "rango_efectivo": 44.14533653687825,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.467718044608472,
+      "rango_efectivo": 28.501154760827752,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.42639026253911544,
+      "rango_efectivo": 20.82075733633206,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.4325196036055351,
+      "rango_efectivo": 18.71718853731028,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.44545796425040274,
+      "rango_efectivo": 18.211494853801717,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.45784218160826723,
+      "rango_efectivo": 18.183508631677395,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.47008326279768725,
+      "rango_efectivo": 18.20391344940006,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4781625761882434,
+      "rango_efectivo": 18.009176094716345,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.4811409051571516,
+      "rango_efectivo": 17.667655262481603,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.4812364722242446,
+      "rango_efectivo": 17.285048762179343,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.48098426436606,
+      "rango_efectivo": 16.976985112114832,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.4802595711033194,
+      "rango_efectivo": 16.651092296894095,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.4797303266041256,
+      "rango_efectivo": 16.324406586225784,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.48162276440696594,
+      "rango_efectivo": 16.028180579914068,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.48196387004590513,
+      "rango_efectivo": 15.691604270296653,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.48235983286902884,
+      "rango_efectivo": 15.38737066983941,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.4816386530721073,
+      "rango_efectivo": 15.03930932957008,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.4805337511474071,
+      "rango_efectivo": 14.716167778638447,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.4784504438684479,
+      "rango_efectivo": 14.398228694568571,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.47768984056470265,
+      "rango_efectivo": 14.122903140387953,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.4760207348799816,
+      "rango_efectivo": 13.89630837066445,
+      "colapso": false
+     }
+    ],
+    "CN_s411": [
+     {
+      "epoca": -1,
+      "de_media": 0.6381914871496392,
+      "rango_efectivo": 43.92419994628977,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.40379842847134345,
+      "rango_efectivo": 25.850625127545104,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.34041069787706263,
+      "rango_efectivo": 17.31022108801243,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.327013907090245,
+      "rango_efectivo": 14.969427081589366,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.32866614828377566,
+      "rango_efectivo": 14.30618605115302,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.33169982338075343,
+      "rango_efectivo": 14.03478636620145,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.33171938388782024,
+      "rango_efectivo": 13.700285850005498,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.3303969610027152,
+      "rango_efectivo": 13.36450018308309,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.3287306554605025,
+      "rango_efectivo": 12.977754013089855,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.32730219738420185,
+      "rango_efectivo": 12.592853132629562,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3254735732336499,
+      "rango_efectivo": 12.201437324207582,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.32185887882542946,
+      "rango_efectivo": 11.787760103188514,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.3183850403214319,
+      "rango_efectivo": 11.417262478194807,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3143536413222991,
+      "rango_efectivo": 11.050512924034127,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.30929710446465997,
+      "rango_efectivo": 10.69742832029172,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.30420158209592063,
+      "rango_efectivo": 10.367050897343377,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.2985626241166393,
+      "rango_efectivo": 10.028401423868068,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.29175290253349206,
+      "rango_efectivo": 9.666663683220918,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.2845895758913799,
+      "rango_efectivo": 9.332867910501168,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.27662161228539084,
+      "rango_efectivo": 8.9928549850173,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.2675406474765122,
+      "rango_efectivo": 8.623569348319494,
+      "colapso": false
+     }
+    ],
+    "CN_s412": [
+     {
+      "epoca": -1,
+      "de_media": 0.6791611045504312,
+      "rango_efectivo": 44.210127719945554,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.47197473399834033,
+      "rango_efectivo": 27.44273242163854,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.3996417172194684,
+      "rango_efectivo": 18.6520842225031,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.3865752043505537,
+      "rango_efectivo": 15.978556802625473,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.3892712775666333,
+      "rango_efectivo": 14.975299009738317,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.398108486045772,
+      "rango_efectivo": 14.48522866606061,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.4073282867886573,
+      "rango_efectivo": 14.12055608089701,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4138850099184317,
+      "rango_efectivo": 13.669762378931715,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.41697609450871037,
+      "rango_efectivo": 13.193724371658679,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.4178705891698736,
+      "rango_efectivo": 12.751850312876863,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.4167148908053977,
+      "rango_efectivo": 12.393724569867063,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.41512676633838963,
+      "rango_efectivo": 12.101000872190756,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.4136201139994482,
+      "rango_efectivo": 11.86377927438805,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.41131130054802545,
+      "rango_efectivo": 11.671702480163983,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.4096243849502904,
+      "rango_efectivo": 11.506054109215938,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.40757152230556465,
+      "rango_efectivo": 11.359349957722173,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.4051741898431973,
+      "rango_efectivo": 11.221081873188192,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.40298546413625025,
+      "rango_efectivo": 11.096175687267658,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.4009647491697408,
+      "rango_efectivo": 10.981939615626445,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.3997453684779645,
+      "rango_efectivo": 10.885315445200142,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.39808107186001385,
+      "rango_efectivo": 10.783564286949929,
+      "colapso": false
+     }
+    ],
+    "CN_s413": [
+     {
+      "epoca": -1,
+      "de_media": 0.6219164467499047,
+      "rango_efectivo": 42.85983724492343,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.3888070977247778,
+      "rango_efectivo": 24.90499159480745,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.3277415147653049,
+      "rango_efectivo": 17.01334855006536,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.3222501626808581,
+      "rango_efectivo": 15.022774917922927,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.3268849267722749,
+      "rango_efectivo": 14.57600777792496,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.33224187814909084,
+      "rango_efectivo": 14.45622683845819,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.3392522717831089,
+      "rango_efectivo": 14.427755938940217,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.3459872943687,
+      "rango_efectivo": 14.33050497503962,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.35316112628479435,
+      "rango_efectivo": 14.20175013371832,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.36016872125672217,
+      "rango_efectivo": 14.012831215717187,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3656650842961646,
+      "rango_efectivo": 13.81330500468256,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.3703812088601324,
+      "rango_efectivo": 13.617759027010866,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.37381738467258385,
+      "rango_efectivo": 13.417805929749914,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3769281049475308,
+      "rango_efectivo": 13.263687412540174,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.3791260700350424,
+      "rango_efectivo": 13.131844374030186,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3809132498105099,
+      "rango_efectivo": 13.024263304682666,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.38191834106587563,
+      "rango_efectivo": 12.911610436288177,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.38218492927789405,
+      "rango_efectivo": 12.811554345183092,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.38179566030222617,
+      "rango_efectivo": 12.714606335581381,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.38105946221948217,
+      "rango_efectivo": 12.624763572742802,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.3803316722493567,
+      "rango_efectivo": 12.536370034554125,
+      "colapso": false
+     }
+    ],
+    "CN_s414": [
+     {
+      "epoca": -1,
+      "de_media": 0.7372154703459137,
+      "rango_efectivo": 45.50659707254736,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.513188249805568,
+      "rango_efectivo": 29.22813560166986,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.43838381387154896,
+      "rango_efectivo": 20.517246235766432,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.4254632724821094,
+      "rango_efectivo": 18.01689073088173,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.4269129447224656,
+      "rango_efectivo": 17.20366436336878,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.43178661279610164,
+      "rango_efectivo": 16.96481211926833,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.43104765328911243,
+      "rango_efectivo": 16.66230781115019,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4258110988691917,
+      "rango_efectivo": 16.153779708784878,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.4170859050352621,
+      "rango_efectivo": 15.568647564918448,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.40819796610457393,
+      "rango_efectivo": 15.01195186296089,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3990336802849014,
+      "rango_efectivo": 14.480991035196531,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.3904081928907295,
+      "rango_efectivo": 13.99807916265161,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.3826702822866582,
+      "rango_efectivo": 13.566860060539254,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3754445699986151,
+      "rango_efectivo": 13.176915256175038,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.368672236033993,
+      "rango_efectivo": 12.828727514715382,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3626907795923315,
+      "rango_efectivo": 12.520821539540341,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.3568267118153679,
+      "rango_efectivo": 12.248623683483702,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.3502030070180088,
+      "rango_efectivo": 11.964157451210498,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.34333605250757726,
+      "rango_efectivo": 11.676237710952314,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.3364745619194447,
+      "rango_efectivo": 11.407419463408067,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.32896462934313697,
+      "rango_efectivo": 11.132212478528,
+      "colapso": false
+     }
+    ],
+    "CN_s415": [
+     {
+      "epoca": -1,
+      "de_media": 0.6725889857568031,
+      "rango_efectivo": 44.14533653687825,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.4674120966924038,
+      "rango_efectivo": 28.220870880082053,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.42468302385990586,
+      "rango_efectivo": 20.171076162793867,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.4306082312093078,
+      "rango_efectivo": 17.922201325641627,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.4443141496283929,
+      "rango_efectivo": 17.32971278193562,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.4565156728034475,
+      "rango_efectivo": 17.17488588665278,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.46532310836513957,
+      "rango_efectivo": 17.080638094250542,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4670752412213036,
+      "rango_efectivo": 16.793837087735167,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.46568036655160217,
+      "rango_efectivo": 16.405193015151244,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.4633132879270189,
+      "rango_efectivo": 15.976066420804049,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.4620698227347356,
+      "rango_efectivo": 15.595077040791749,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.46245375345272055,
+      "rango_efectivo": 15.24272863474095,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.4629262334191049,
+      "rango_efectivo": 14.931229091363642,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.4637178878210394,
+      "rango_efectivo": 14.631613679076896,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.4641115436712962,
+      "rango_efectivo": 14.36659776273621,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.4644094565780835,
+      "rango_efectivo": 14.127458767491252,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.46494685338995656,
+      "rango_efectivo": 13.91767154712734,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.46543715366003247,
+      "rango_efectivo": 13.73311537920901,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.46481266621204465,
+      "rango_efectivo": 13.54867253604314,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.46501978041387215,
+      "rango_efectivo": 13.377348290576451,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.46487543158909606,
+      "rango_efectivo": 13.22077574363284,
+      "colapso": false
+     }
+    ],
+    "A_s411": [
+     {
+      "epoca": -1,
+      "de_media": 0.6233521439968587,
+      "rango_efectivo": 43.36816915023919,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.4025315805065215,
+      "rango_efectivo": 26.31882086886498,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.35016898465313934,
+      "rango_efectivo": 18.065183860811974,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.3415190490851151,
+      "rango_efectivo": 15.436908745869099,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.3471273894030293,
+      "rango_efectivo": 14.603163934868956,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.3574354883110051,
+      "rango_efectivo": 14.31293760664102,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.3660346778083182,
+      "rango_efectivo": 14.052944776843827,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.37306173642434726,
+      "rango_efectivo": 13.860308685175212,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.37988622220888524,
+      "rango_efectivo": 13.752519534630894,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.386276821180684,
+      "rango_efectivo": 13.654345670309409,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.39021053837306985,
+      "rango_efectivo": 13.473682920542258,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.39232462618291697,
+      "rango_efectivo": 13.276538957661106,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.39257950623127513,
+      "rango_efectivo": 13.062532498391976,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3931404523373695,
+      "rango_efectivo": 12.864663039811726,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.3943522932227105,
+      "rango_efectivo": 12.703318368925611,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3951523822685906,
+      "rango_efectivo": 12.557904994414548,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.3956993353834493,
+      "rango_efectivo": 12.435731434830792,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.39545877573093136,
+      "rango_efectivo": 12.3122484913094,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.3944990081421831,
+      "rango_efectivo": 12.206913907531398,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.39338492635503086,
+      "rango_efectivo": 12.095900577499025,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.39278499840881514,
+      "rango_efectivo": 12.001674612055083,
+      "colapso": false
+     }
+    ],
+    "A_s412": [
+     {
+      "epoca": -1,
+      "de_media": 0.6220715660310612,
+      "rango_efectivo": 42.56074981364978,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.4181658879451634,
+      "rango_efectivo": 25.326487750002617,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.34699114536241565,
+      "rango_efectivo": 17.260291006544545,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.3349733532505351,
+      "rango_efectivo": 14.86939386814593,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.33656361184644124,
+      "rango_efectivo": 14.021538874486264,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.34059406060969166,
+      "rango_efectivo": 13.57667338935603,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.34185781972122786,
+      "rango_efectivo": 13.197634962235307,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.34208390239766034,
+      "rango_efectivo": 12.958698021550317,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.342335031413335,
+      "rango_efectivo": 12.751773312685698,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.341845819238373,
+      "rango_efectivo": 12.502741074984586,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.33920028290790444,
+      "rango_efectivo": 12.183971539546832,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.3365521684894408,
+      "rango_efectivo": 11.87108866187074,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.33501812722424185,
+      "rango_efectivo": 11.593268724118927,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.33386544265704443,
+      "rango_efectivo": 11.35126772828364,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.33359538048248577,
+      "rango_efectivo": 11.134109897619835,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.3335130447389717,
+      "rango_efectivo": 10.945140928807861,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.3331655605585592,
+      "rango_efectivo": 10.786813281139782,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.33236103476129475,
+      "rango_efectivo": 10.650742755225348,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.3310594994144881,
+      "rango_efectivo": 10.524536556847377,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.32994594082301854,
+      "rango_efectivo": 10.416167675118393,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.32886698764812294,
+      "rango_efectivo": 10.313849043029492,
+      "colapso": false
+     }
+    ],
+    "A_s413": [
+     {
+      "epoca": -1,
+      "de_media": 0.646810768036098,
+      "rango_efectivo": 43.57478777902455,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.3973666652588513,
+      "rango_efectivo": 25.552326304354256,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.33470260838945937,
+      "rango_efectivo": 17.978553575197296,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.31949560503626756,
+      "rango_efectivo": 15.449371069693472,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.31891920993119127,
+      "rango_efectivo": 14.607467014836082,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.3218592671622245,
+      "rango_efectivo": 14.295186278188599,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.3261964703442169,
+      "rango_efectivo": 14.007382324334356,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.32812074430348487,
+      "rango_efectivo": 13.622295398029292,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.3271974002675776,
+      "rango_efectivo": 13.242786293108509,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.3254750567220903,
+      "rango_efectivo": 12.901936351489597,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.3215541108364197,
+      "rango_efectivo": 12.546228988776098,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.3163991794026497,
+      "rango_efectivo": 12.187884265316455,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.310769852846145,
+      "rango_efectivo": 11.812112174579324,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.3052285520343748,
+      "rango_efectivo": 11.465760276902255,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.2992173129768365,
+      "rango_efectivo": 11.155230237739367,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.2939572446694617,
+      "rango_efectivo": 10.870320462125889,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.28883717649069646,
+      "rango_efectivo": 10.604375589791989,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.28383295699278677,
+      "rango_efectivo": 10.35531363548404,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.2791873977584949,
+      "rango_efectivo": 10.134882814999504,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.27461586490623024,
+      "rango_efectivo": 9.926769926189843,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.27058162602567937,
+      "rango_efectivo": 9.741139027202998,
+      "colapso": false
+     }
+    ],
+    "A_s414": [
+     {
+      "epoca": -1,
+      "de_media": 0.7172656308639853,
+      "rango_efectivo": 44.853174604507274,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.48149281988329806,
+      "rango_efectivo": 27.49849857312957,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.41168897717228575,
+      "rango_efectivo": 19.779567958006332,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.4070790216789689,
+      "rango_efectivo": 17.73471211751599,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.4245522269937992,
+      "rango_efectivo": 17.14638953870682,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.44173919234225906,
+      "rango_efectivo": 16.729680773538135,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.4486346498049195,
+      "rango_efectivo": 16.234314565322425,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.44778108837135844,
+      "rango_efectivo": 15.747689372856469,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.4445266945753676,
+      "rango_efectivo": 15.283719580056236,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.44059491695339403,
+      "rango_efectivo": 14.843879435496037,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.436989887713141,
+      "rango_efectivo": 14.452957002610859,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.4323243560801995,
+      "rango_efectivo": 14.086678713747629,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.42822166574012743,
+      "rango_efectivo": 13.776750638514574,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.42370532497752644,
+      "rango_efectivo": 13.479064821525505,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.4184423698708084,
+      "rango_efectivo": 13.207211829902379,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.41280332744708564,
+      "rango_efectivo": 12.96080680286955,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.40714357903254295,
+      "rango_efectivo": 12.736145310448627,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.4013088904393371,
+      "rango_efectivo": 12.517258540516881,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.39606490890878027,
+      "rango_efectivo": 12.300675410442492,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.39127403889435897,
+      "rango_efectivo": 12.09827691895629,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.38736987704096015,
+      "rango_efectivo": 11.912385184142243,
+      "colapso": false
+     }
+    ],
+    "A_s415": [
+     {
+      "epoca": -1,
+      "de_media": 0.7159945140610415,
+      "rango_efectivo": 45.11135673296858,
+      "colapso": false
+     },
+     {
+      "epoca": 0,
+      "de_media": 0.4783381077467499,
+      "rango_efectivo": 28.41998704736099,
+      "colapso": false
+     },
+     {
+      "epoca": 1,
+      "de_media": 0.40428762834456056,
+      "rango_efectivo": 20.562682111888634,
+      "colapso": false
+     },
+     {
+      "epoca": 2,
+      "de_media": 0.39176001565294266,
+      "rango_efectivo": 18.24581569621402,
+      "colapso": false
+     },
+     {
+      "epoca": 3,
+      "de_media": 0.3994344552521044,
+      "rango_efectivo": 17.560305263128242,
+      "colapso": false
+     },
+     {
+      "epoca": 4,
+      "de_media": 0.40914661603833424,
+      "rango_efectivo": 17.31370503083787,
+      "colapso": false
+     },
+     {
+      "epoca": 5,
+      "de_media": 0.4142462682586564,
+      "rango_efectivo": 17.05588523049877,
+      "colapso": false
+     },
+     {
+      "epoca": 6,
+      "de_media": 0.4157086315625572,
+      "rango_efectivo": 16.700430673727773,
+      "colapso": false
+     },
+     {
+      "epoca": 7,
+      "de_media": 0.41602955194868496,
+      "rango_efectivo": 16.34318538047743,
+      "colapso": false
+     },
+     {
+      "epoca": 8,
+      "de_media": 0.4149351787906456,
+      "rango_efectivo": 15.998696287842053,
+      "colapso": false
+     },
+     {
+      "epoca": 9,
+      "de_media": 0.41344614816391956,
+      "rango_efectivo": 15.637049438797565,
+      "colapso": false
+     },
+     {
+      "epoca": 10,
+      "de_media": 0.41058591502853015,
+      "rango_efectivo": 15.266756187143951,
+      "colapso": false
+     },
+     {
+      "epoca": 11,
+      "de_media": 0.406140627681312,
+      "rango_efectivo": 14.89142482326978,
+      "colapso": false
+     },
+     {
+      "epoca": 12,
+      "de_media": 0.40075023143398975,
+      "rango_efectivo": 14.545304890380509,
+      "colapso": false
+     },
+     {
+      "epoca": 13,
+      "de_media": 0.39695129344336133,
+      "rango_efectivo": 14.232438019866967,
+      "colapso": false
+     },
+     {
+      "epoca": 14,
+      "de_media": 0.39339238839839796,
+      "rango_efectivo": 13.947024642410598,
+      "colapso": false
+     },
+     {
+      "epoca": 15,
+      "de_media": 0.390302284343546,
+      "rango_efectivo": 13.696681459322466,
+      "colapso": false
+     },
+     {
+      "epoca": 16,
+      "de_media": 0.3875587198709313,
+      "rango_efectivo": 13.469298338111281,
+      "colapso": false
+     },
+     {
+      "epoca": 17,
+      "de_media": 0.3834297974278213,
+      "rango_efectivo": 13.20386659451864,
+      "colapso": false
+     },
+     {
+      "epoca": 18,
+      "de_media": 0.3800819323675807,
+      "rango_efectivo": 12.977791005556544,
+      "colapso": false
+     },
+     {
+      "epoca": 19,
+      "de_media": 0.3766451321865654,
+      "rango_efectivo": 12.771473054572436,
+      "colapso": false
+     }
+    ]
+   }
+  },
+  "seguimiento_HoveringDrone": {
+   "nota": "Seguimiento descriptivo (§6.3): sin intervalos confirmatorios ni conteos.",
+   "unidad": "HoveringDrone",
+   "auc_medio": {
+    "B": 71.86399999999999,
+    "C": 74.52000000000001,
+    "CN": 70.104,
+    "A": 64.51199999999999,
+    "C0": 37.751999999999995
+   },
+   "delta": {
+    "C-B": 2.656,
+    "C-A": 10.008,
+    "C-CN": 4.415999999999999,
+    "C-C0": 36.768,
+    "CN-B": -1.759999999999998,
+    "A-B": -7.3519999999999985
+   }
+  },
+  "exploratorio": {
+   "nota": "Exploratorio: no decide.",
+   "auc_mezcla_de_dominios": {
+    "B": {
+     "3DPrinter": 54.105999999999995,
+     "AirCompressor": 52.410000000000004,
+     "BrushlessMotor": 56.188,
+     "HairDryer": 50.544,
+     "RoboticArm": 50.83800000000001,
+     "Scanner": 59.79799999999999,
+     "ToothBrush": 44.678,
+     "ToyCircuit": 57.791999999999994
+    },
+    "C": {
+     "3DPrinter": 57.188,
+     "AirCompressor": 50.135999999999996,
+     "BrushlessMotor": 49.38,
+     "HairDryer": 48.422000000000004,
+     "RoboticArm": 51.775999999999996,
+     "Scanner": 60.424,
+     "ToothBrush": 51.95799999999999,
+     "ToyCircuit": 55.24400000000001
+    },
+    "CN": {
+     "3DPrinter": 56.57000000000001,
+     "AirCompressor": 47.652,
+     "BrushlessMotor": 52.193999999999996,
+     "HairDryer": 46.358000000000004,
+     "RoboticArm": 50.012,
+     "Scanner": 60.396,
+     "ToothBrush": 56.038,
+     "ToyCircuit": 50.728
+    },
+    "A": {
+     "3DPrinter": 52.962,
+     "AirCompressor": 49.766000000000005,
+     "BrushlessMotor": 52.428,
+     "HairDryer": 45.988,
+     "RoboticArm": 50.172000000000004,
+     "Scanner": 65.386,
+     "ToothBrush": 53.29,
+     "ToyCircuit": 53.572
+    },
+    "C0": {
+     "3DPrinter": 50.43000000000001,
+     "AirCompressor": 47.02,
+     "BrushlessMotor": 53.13000000000001,
+     "HairDryer": 52.34400000000001,
+     "RoboticArm": 50.264,
+     "Scanner": 49.779999999999994,
+     "ToothBrush": 53.322,
+     "ToyCircuit": 51.604
+    }
+   },
+   "auc_l2_crudo": {
+    "B": {
+     "3DPrinter": 50.248,
+     "AirCompressor": 50.768,
+     "BrushlessMotor": 55.352,
+     "HairDryer": 50.2,
+     "RoboticArm": 45.495999999999995,
+     "Scanner": 50.4,
+     "ToothBrush": 44.104,
+     "ToyCircuit": 69.128
+    },
+    "C": {
+     "3DPrinter": 53.879999999999995,
+     "AirCompressor": 50.239999999999995,
+     "BrushlessMotor": 49.168,
+     "HairDryer": 46.559999999999995,
+     "RoboticArm": 55.624,
+     "Scanner": 60.056,
+     "ToothBrush": 40.696,
+     "ToyCircuit": 58.84000000000001
+    },
+    "CN": {
+     "3DPrinter": 54.160000000000004,
+     "AirCompressor": 51.176,
+     "BrushlessMotor": 51.11999999999999,
+     "HairDryer": 41.976,
+     "RoboticArm": 52.96,
+     "Scanner": 58.239999999999995,
+     "ToothBrush": 44.448,
+     "ToyCircuit": 50.535999999999994
+    },
+    "A": {
+     "3DPrinter": 48.896,
+     "AirCompressor": 50.296,
+     "BrushlessMotor": 53.967999999999996,
+     "HairDryer": 41.495999999999995,
+     "RoboticArm": 54.367999999999995,
+     "Scanner": 66.12,
+     "ToothBrush": 42.888,
+     "ToyCircuit": 53.456
+    },
+    "C0": {
+     "3DPrinter": 56.23199999999999,
+     "AirCompressor": 49.712,
+     "BrushlessMotor": 47.736000000000004,
+     "HairDryer": 55.784000000000006,
+     "RoboticArm": 49.16,
+     "Scanner": 53.552,
+     "ToothBrush": 50.632,
+     "ToyCircuit": 57.376
+    }
+   },
+   "auc_coseno": {
+    "B": {},
+    "C": {
+     "3DPrinter": 53.85600000000001,
+     "AirCompressor": 50.232,
+     "BrushlessMotor": 49.152,
+     "HairDryer": 46.584,
+     "RoboticArm": 55.696000000000005,
+     "Scanner": 60.064,
+     "ToothBrush": 40.6,
+     "ToyCircuit": 58.79200000000001
+    },
+    "CN": {
+     "3DPrinter": 54.160000000000004,
+     "AirCompressor": 51.184000000000005,
+     "BrushlessMotor": 51.367999999999995,
+     "HairDryer": 42.056,
+     "RoboticArm": 52.903999999999996,
+     "Scanner": 58.224000000000004,
+     "ToothBrush": 44.504,
+     "ToyCircuit": 50.352
+    },
+    "A": {
+     "3DPrinter": 48.848,
+     "AirCompressor": 50.288,
+     "BrushlessMotor": 53.992000000000004,
+     "HairDryer": 41.504000000000005,
+     "RoboticArm": 54.4,
+     "Scanner": 66.144,
+     "ToothBrush": 42.903999999999996,
+     "ToyCircuit": 53.8
+    },
+    "C0": {
+     "3DPrinter": 55.352,
+     "AirCompressor": 50.304,
+     "BrushlessMotor": 44.751999999999995,
+     "HairDryer": 54.936,
+     "RoboticArm": 49.39999999999999,
+     "Scanner": 54.65599999999999,
+     "ToothBrush": 50.128,
+     "ToyCircuit": 56.431999999999995
+    }
+   },
+   "comparaciones": {
+    "C-C0": {
+     "entre_maquinas": {
+      "media": 2.844,
+      "de": 8.797115371367076,
+      "n": 8,
+      "inf": -4.510572500453202,
+      "sup": 10.198572500453201
+     },
+     "por_semilla": {
+      "media": 2.844,
+      "de": 3.891796500332461,
+      "n": 5,
+      "inf": -1.98830360279822,
+      "sup": 7.676303602798219
+     },
+     "a_favor": 5,
+     "necesarias": 6,
+     "delta_u": {
+      "3DPrinter": 1.528,
+      "AirCompressor": 5.888000000000001,
+      "BrushlessMotor": -0.20799999999999982,
+      "HairDryer": -0.19200000000000017,
+      "RoboticArm": 6.527999999999999,
+      "Scanner": 14.191999999999998,
+      "ToothBrush": -15.0,
+      "ToyCircuit": 10.016
+     },
+     "delta_por_semilla": {
+      "411": -0.4450000000000012,
+      "412": 0.23500000000000032,
+      "413": 8.334999999999997,
+      "414": 5.569999999999999,
+      "415": 0.5250000000000021
+     }
+    },
+    "CN-B": {
+     "entre_maquinas": {
+      "media": -0.7799999999999998,
+      "de": 5.950025786258649,
+      "n": 8,
+      "inf": -5.754346041548503,
+      "sup": 4.194346041548503
+     },
+     "por_semilla": {
+      "media": -0.7799999999999997,
+      "de": 1.9003058964282566,
+      "n": 5,
+      "inf": -3.139541417169297,
+      "sup": 1.5795414171692972
+     },
+     "a_favor": 3,
+     "necesarias": 6,
+     "delta_u": {
+      "3DPrinter": 3.3920000000000003,
+      "AirCompressor": -0.4079999999999998,
+      "BrushlessMotor": -2.503999999999998,
+      "HairDryer": -7.704000000000001,
+      "RoboticArm": 7.392000000000001,
+      "Scanner": -1.5680000000000007,
+      "ToothBrush": 4.88,
+      "ToyCircuit": -9.72
+     },
+     "delta_por_semilla": {
+      "411": -1.6999999999999993,
+      "412": 1.04,
+      "413": 1.1800000000000006,
+      "414": -1.125,
+      "415": -3.295
+     }
+    },
+    "A-B": {
+     "entre_maquinas": {
+      "media": -0.5320000000000003,
+      "de": 5.881799530270111,
+      "n": 8,
+      "inf": -5.449307464137621,
+      "sup": 4.385307464137621
+     },
+     "por_semilla": {
+      "media": -0.5320000000000003,
+      "de": 1.6845310920253154,
+      "n": 5,
+      "inf": -2.623621610822706,
+      "sup": 1.559621610822706
+     },
+     "a_favor": 3,
+     "necesarias": 6,
+     "delta_u": {
+      "3DPrinter": -3.528,
+      "AirCompressor": -0.34399999999999975,
+      "BrushlessMotor": 1.0320000000000022,
+      "HairDryer": -7.999999999999998,
+      "RoboticArm": 8.952,
+      "Scanner": 5.535999999999997,
+      "ToothBrush": -0.43200000000000216,
+      "ToyCircuit": -7.4719999999999995
+     },
+     "delta_por_semilla": {
+      "411": 0.875,
+      "412": -0.034999999999999254,
+      "413": 0.09499999999999975,
+      "414": -0.13500000000000068,
+      "415": -3.460000000000001
+     }
+    }
+   }
+  }
+ },
+ "C_seguimiento": {
+  "etapa": "(b) C, seguimiento sobre un conjunto ya usado en ÉTER-19 (descriptivo)",
+  "hora_lectura": "2026-12-26 19:14:02",
+  "archivos_sha256": {
+   "ground_truth_Vacuum_section_00_test.csv": "39bc8108bc4ea16c6d74c4dc6b7739d129ea84e43aae8c5a37ee1c24e1c7a235",
+   "ground_truth_ToyTank_section_00_test.csv": "8123ca69f7d821ba843fbb541278f8a1e6ee7fe887bfa80a9ee5fb5818eac0eb",
+   "ground_truth_ToyNscale_section_00_test.csv": "962a69bf714e7eaf2b7c27ac2315ff2a7a53f024afce110f49f120b0eaa3448c",
+   "ground_truth_ToyDrone_section_00_test.csv": "b2b43a4a4278b87591a310f88e873f406ee1c343a638c0946eb5efef9db4f0d6",
+   "ground_truth_bandsaw_section_00_test.csv": "618fbc0721dd826a61a735c41e59eb41c53149d455ddea0b423beb00add3d22c",
+   "ground_truth_grinder_section_00_test.csv": "aa5141bd4966fc2bb9c642996da8a7e8f90afdd26cb8bd4ec97a409faf4b2997",
+   "ground_truth_shaker_section_00_test.csv": "c6eb67bfcefa07eb9d7d76aad26a63e3e08c4e9272486b1c808bc72c939b7d0a"
+  },
+  "V": [
+   "ToyDrone_s00",
+   "ToyNscale_s00",
+   "ToyTank_s00",
+   "Vacuum_s00",
+   "bandsaw_s00",
+   "grinder_s00",
+   "shaker_s00"
+  ],
+  "n": 7,
+  "corridas_nulas": {},
+  "auc_medio": {
+   "B": {
+    "ToyDrone_s00": 59.408,
+    "ToyNscale_s00": 57.312,
+    "ToyTank_s00": 45.256,
+    "Vacuum_s00": 37.0,
+    "bandsaw_s00": 60.05970149253731,
+    "grinder_s00": 61.19072343371408,
+    "shaker_s00": 63.018867924528294
+   },
+   "C": {
+    "ToyDrone_s00": 52.64,
+    "ToyNscale_s00": 60.464,
+    "ToyTank_s00": 41.088,
+    "Vacuum_s00": 56.455999999999996,
+    "bandsaw_s00": 49.917910447761194,
+    "grinder_s00": 42.83835237106265,
+    "shaker_s00": 68.4020023103581
+   },
+   "CN": {
+    "ToyDrone_s00": 51.879999999999995,
+    "ToyNscale_s00": 59.495999999999995,
+    "ToyTank_s00": 46.239999999999995,
+    "Vacuum_s00": 55.376,
+    "bandsaw_s00": 46.57462686567165,
+    "grinder_s00": 44.00138456213222,
+    "shaker_s00": 65.68348093954563
+   },
+   "A": {
+    "ToyDrone_s00": 45.16799999999999,
+    "ToyNscale_s00": 59.176,
+    "ToyTank_s00": 46.4,
+    "Vacuum_s00": 58.751999999999995,
+    "bandsaw_s00": 42.20149253731343,
+    "grinder_s00": 40.809968847352025,
+    "shaker_s00": 63.80438968040046
+   },
+   "C0": {
+    "ToyDrone_s00": 56.384,
+    "ToyNscale_s00": 56.32000000000001,
+    "ToyTank_s00": 48.624,
+    "Vacuum_s00": 51.720000000000006,
+    "bandsaw_s00": 57.514925373134325,
+    "grinder_s00": 57.45932848736587,
+    "shaker_s00": 55.65652676164806
+   }
+  },
+  "comparaciones": {
+   "C-B": {
+    "entre_maquinas": {
+     "media": -1.6341468173711076,
+     "de": 12.258327933069157,
+     "n": 7,
+     "inf": -12.97120928775844,
+     "sup": 9.702915653016225
+    },
+    "por_semilla": {
+     "media": -1.6341468173711065,
+     "de": 1.6170209544719854,
+     "n": 5,
+     "inf": -3.6419435208800586,
+     "sup": 0.37364988613784544
+    },
+    "a_favor": 3,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": -6.7680000000000025,
+     "ToyNscale_s00": 3.1520000000000024,
+     "ToyTank_s00": -4.168000000000002,
+     "Vacuum_s00": 19.456,
+     "bandsaw_s00": -10.141791044776117,
+     "grinder_s00": -18.352371062651436,
+     "shaker_s00": 5.383134385829803
+    },
+    "delta_por_semilla": {
+     "411": -3.8759141964716375,
+     "412": -1.5269736618395595,
+     "413": -1.1933260698081634,
+     "414": -2.1644424885004727,
+     "415": 0.5899223297643
+    }
+   },
+   "C-A": {
+    "entre_maquinas": {
+     "media": 2.2134877234451484,
+     "de": 4.855880964874604,
+     "n": 7,
+     "inf": -2.2774531412576526,
+     "sup": 6.70442858814795
+    },
+    "por_semilla": {
+     "media": 2.213487723445149,
+     "de": 2.1235519171150057,
+     "n": 5,
+     "inf": -0.4232502403531373,
+     "sup": 4.8502256872434355
+    },
+    "a_favor": 5,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": 7.4719999999999995,
+     "ToyNscale_s00": 1.2880000000000025,
+     "ToyTank_s00": -5.312,
+     "Vacuum_s00": -2.295999999999998,
+     "bandsaw_s00": 7.716417910447762,
+     "grinder_s00": 2.028383523710629,
+     "shaker_s00": 4.597612629957645
+    },
+    "delta_por_semilla": {
+     "411": -0.3961128483757049,
+     "412": 2.698132046697821,
+     "413": 0.7793224118598151,
+     "414": 2.8523267071813074,
+     "415": 5.133770299862505
+    }
+   },
+   "C-CN": {
+    "entre_maquinas": {
+     "media": 0.3649675374046374,
+     "de": 2.834674181976457,
+     "n": 7,
+     "inf": -2.2566688276632196,
+     "sup": 2.986603902472494
+    },
+    "por_semilla": {
+     "media": 0.36496753740463744,
+     "de": 2.3993752338883674,
+     "n": 5,
+     "inf": -2.6142503086962843,
+     "sup": 3.344185383505559
+    },
+    "a_favor": 5,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": 0.7599999999999995,
+     "ToyNscale_s00": 0.9680000000000035,
+     "ToyTank_s00": -5.152000000000001,
+     "Vacuum_s00": 1.0800000000000012,
+     "bandsaw_s00": 3.343283582089555,
+     "grinder_s00": -1.1630321910695727,
+     "shaker_s00": 2.7185213708124762
+    },
+    "delta_por_semilla": {
+     "411": 1.3948082393061694,
+     "412": -1.405016814306413,
+     "413": -0.509370385107571,
+     "414": -1.7232059299538653,
+     "415": 4.067622577084867
+    }
+   },
+   "C-C0": {
+    "entre_maquinas": {
+     "media": -1.6960736418523286,
+     "de": 9.347096953444185,
+     "n": 7,
+     "inf": -10.340696518361728,
+     "sup": 6.948549234657071
+    },
+    "por_semilla": {
+     "media": -1.696073641852329,
+     "de": 3.255334389985018,
+     "n": 5,
+     "inf": -5.738105156011337,
+     "sup": 2.3459578723066796
+    },
+    "a_favor": 3,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": -3.7440000000000024,
+     "ToyNscale_s00": 4.144000000000004,
+     "ToyTank_s00": -7.536000000000001,
+     "Vacuum_s00": 4.736,
+     "bandsaw_s00": -7.597014925373133,
+     "grinder_s00": -14.620976116303217,
+     "shaker_s00": 12.745475548710047
+    },
+    "delta_por_semilla": {
+     "411": -5.986116386017648,
+     "412": -1.4506471350240833,
+     "413": -1.6065863120616026,
+     "414": -2.5552834763870615,
+     "415": 3.1182651002287503
+    }
+   },
+   "CN-B": {
+    "entre_maquinas": {
+     "media": -1.9991143547757433,
+     "de": 11.948025189891691,
+     "n": 7,
+     "inf": -13.049194652443969,
+     "sup": 9.050965942892482
+    },
+    "por_semilla": {
+     "media": -1.999114354775744,
+     "de": 2.2677070765293634,
+     "n": 5,
+     "inf": -4.814844590174163,
+     "sup": 0.8166158806226749
+    },
+    "a_favor": 4,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": -7.528000000000001,
+     "ToyNscale_s00": 2.183999999999999,
+     "ToyTank_s00": 0.9839999999999989,
+     "Vacuum_s00": 18.376000000000005,
+     "bandsaw_s00": -13.485074626865673,
+     "grinder_s00": -17.18933887158186,
+     "shaker_s00": 2.664613015017326
+    },
+    "delta_por_semilla": {
+     "411": -5.270722435777807,
+     "412": -0.12195684753314648,
+     "413": -0.6839556847005923,
+     "414": -0.44123655854660726,
+     "415": -3.4777002473205667
+    }
+   },
+   "A-B": {
+    "entre_maquinas": {
+     "media": -3.847634540816255,
+     "de": 14.787315082580795,
+     "n": 7,
+     "inf": -17.523620023980396,
+     "sup": 9.828350942347885
+    },
+    "por_semilla": {
+     "media": -3.847634540816255,
+     "de": 1.1879549068091793,
+     "n": 5,
+     "inf": -5.322675380090721,
+     "sup": -2.3725937015417893
+    },
+    "a_favor": 4,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyDrone_s00": -14.240000000000004,
+     "ToyNscale_s00": 1.864,
+     "ToyTank_s00": 1.1439999999999984,
+     "Vacuum_s00": 21.752,
+     "bandsaw_s00": -17.85820895522388,
+     "grinder_s00": -20.38075458636206,
+     "shaker_s00": 0.7855217558721577
+    },
+    "delta_por_semilla": {
+     "411": -3.4798013480959327,
+     "412": -4.22510570853738,
+     "413": -1.9726484816679783,
+     "414": -5.01676919568178,
+     "415": -4.543847970098205
+    }
+   }
+  }
+ },
+ "B_replica": {
+  "etapa": "(c) B, réplica descriptiva",
+  "hora_lectura": "2026-12-26 19:14:03",
+  "V": [
+   "ToyTrain_s00",
+   "ToyTrain_s01",
+   "ToyTrain_s02",
+   "gearbox_s00",
+   "gearbox_s01",
+   "gearbox_s02"
+  ],
+  "n": 6,
+  "corridas_nulas": {},
+  "auc_medio": {
+   "B": {
+    "ToyTrain_s00": 64.58888888888889,
+    "ToyTrain_s01": 52.78888888888889,
+    "ToyTrain_s02": 48.044444444444444,
+    "gearbox_s00": 42.63333333333333,
+    "gearbox_s01": 61.73333333333333,
+    "gearbox_s02": 70.94444444444444
+   },
+   "C": {
+    "ToyTrain_s00": 52.28888888888889,
+    "ToyTrain_s01": 52.96666666666666,
+    "ToyTrain_s02": 51.233333333333334,
+    "gearbox_s00": 55.97777777777778,
+    "gearbox_s01": 65.47777777777777,
+    "gearbox_s02": 60.866666666666674
+   },
+   "CN": {
+    "ToyTrain_s00": 52.65555555555555,
+    "ToyTrain_s01": 51.97777777777778,
+    "ToyTrain_s02": 55.07777777777778,
+    "gearbox_s00": 56.466666666666676,
+    "gearbox_s01": 58.84444444444445,
+    "gearbox_s02": 58.41111111111111
+   },
+   "A": {
+    "ToyTrain_s00": 51.08888888888889,
+    "ToyTrain_s01": 52.677777777777784,
+    "ToyTrain_s02": 50.333333333333336,
+    "gearbox_s00": 57.31111111111111,
+    "gearbox_s01": 63.68888888888889,
+    "gearbox_s02": 53.25555555555555
+   },
+   "C0": {
+    "ToyTrain_s00": 18.81111111111111,
+    "ToyTrain_s01": 60.1,
+    "ToyTrain_s02": 36.63333333333333,
+    "gearbox_s00": 55.455555555555556,
+    "gearbox_s01": 55.84444444444445,
+    "gearbox_s02": 46.25555555555555
+   }
+  },
+  "comparaciones": {
+   "C-B": {
+    "entre_maquinas": {
+     "media": -0.320370370370371,
+     "de": 9.534479124790717,
+     "n": 6,
+     "inf": -10.326192571770024,
+     "sup": 9.685451831029281
+    },
+    "por_semilla": {
+     "media": -0.3203703703703708,
+     "de": 2.612666991138434,
+     "n": 5,
+     "inf": -3.564424912562317,
+     "sup": 2.9236841718215754
+    },
+    "a_favor": 4,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": -12.3,
+     "ToyTrain_s01": 0.17777777777777856,
+     "ToyTrain_s02": 3.1888888888888856,
+     "gearbox_s00": 13.344444444444445,
+     "gearbox_s01": 3.744444444444446,
+     "gearbox_s02": -10.07777777777778
+    },
+    "delta_por_semilla": {
+     "411": -0.18518518518518454,
+     "412": 1.2407407407407405,
+     "413": -4.796296296296295,
+     "414": 1.7592592592592584,
+     "415": 0.3796296296296262
+    }
+   },
+   "C-A": {
+    "entre_maquinas": {
+     "media": 1.7425925925925914,
+     "de": 3.0666136603041125,
+     "n": 6,
+     "inf": -1.4756210763224218,
+     "sup": 4.960806261507605
+    },
+    "por_semilla": {
+     "media": 1.7425925925925914,
+     "de": 4.114589161062705,
+     "n": 5,
+     "inf": -3.3663446360983986,
+     "sup": 6.851529821283581
+    },
+    "a_favor": 5,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": 1.1999999999999986,
+     "ToyTrain_s01": 0.28888888888888714,
+     "ToyTrain_s02": 0.8999999999999971,
+     "gearbox_s00": -1.3333333333333344,
+     "gearbox_s01": 1.78888888888889,
+     "gearbox_s02": 7.611111111111109
+    },
+    "delta_por_semilla": {
+     "411": -3.324074074074074,
+     "412": 5.712962962962961,
+     "413": -2.0370370370370368,
+     "414": 3.9444444444444415,
+     "415": 4.416666666666664
+    }
+   },
+   "C-CN": {
+    "entre_maquinas": {
+     "media": 0.8962962962962958,
+     "de": 3.502624530380477,
+     "n": 6,
+     "inf": -2.7794827190589113,
+     "sup": 4.572075311651503
+    },
+    "por_semilla": {
+     "media": 0.8962962962962957,
+     "de": 2.5742605847697404,
+     "n": 5,
+     "inf": -2.3000703938072595,
+     "sup": 4.092662986399851
+    },
+    "a_favor": 3,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": -0.3666666666666686,
+     "ToyTrain_s01": 0.98888888888889,
+     "ToyTrain_s02": -3.844444444444447,
+     "gearbox_s00": -0.4888888888888886,
+     "gearbox_s01": 6.633333333333335,
+     "gearbox_s02": 2.4555555555555544
+    },
+    "delta_por_semilla": {
+     "411": 3.824074074074076,
+     "412": -2.0648148148148167,
+     "413": 0.7129629629629642,
+     "414": -1.1296296296296322,
+     "415": 3.138888888888887
+    }
+   },
+   "C-C0": {
+    "entre_maquinas": {
+     "media": 10.951851851851854,
+     "de": 13.940631912040281,
+     "n": 6,
+     "inf": -3.6779441193145193,
+     "sup": 25.58164782301823
+    },
+    "por_semilla": {
+     "media": 10.951851851851853,
+     "de": 5.9588905175606595,
+     "n": 5,
+     "inf": 3.552912026958987,
+     "sup": 18.35079167674472
+    },
+    "a_favor": 5,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": 33.477777777777774,
+     "ToyTrain_s01": -7.133333333333333,
+     "ToyTrain_s02": 14.6,
+     "gearbox_s00": 0.5222222222222228,
+     "gearbox_s01": 9.633333333333336,
+     "gearbox_s02": 14.611111111111109
+    },
+    "delta_por_semilla": {
+     "411": 10.601851851851853,
+     "412": 17.685185185185187,
+     "413": 4.38888888888889,
+     "414": 5.87037037037037,
+     "415": 16.212962962962962
+    }
+   },
+   "CN-B": {
+    "entre_maquinas": {
+     "media": -1.216666666666667,
+     "de": 10.39653491657701,
+     "n": 6,
+     "inf": -12.127160939545607,
+     "sup": 9.693827606212274
+    },
+    "por_semilla": {
+     "media": -1.2166666666666666,
+     "de": 4.059267073863795,
+     "n": 5,
+     "inf": -6.256912451377281,
+     "sup": 3.8235791180439476
+    },
+    "a_favor": 2,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": -11.933333333333334,
+     "ToyTrain_s01": -0.8111111111111114,
+     "ToyTrain_s02": 7.033333333333333,
+     "gearbox_s00": 13.833333333333334,
+     "gearbox_s01": -2.8888888888888884,
+     "gearbox_s02": -12.533333333333335
+    },
+    "delta_por_semilla": {
+     "411": -4.00925925925926,
+     "412": 3.305555555555557,
+     "413": -5.5092592592592595,
+     "414": 2.8888888888888906,
+     "415": -2.759259259259261
+    }
+   },
+   "A-B": {
+    "entre_maquinas": {
+     "media": -2.062962962962962,
+     "de": 11.782398813938512,
+     "n": 6,
+     "inf": -14.42783220177821,
+     "sup": 10.301906275852287
+    },
+    "por_semilla": {
+     "media": -2.0629629629629624,
+     "de": 3.0520701220939084,
+     "n": 5,
+     "inf": -5.852608553560335,
+     "sup": 1.72668262763441
+    },
+    "a_favor": 3,
+    "necesarias": 5,
+    "delta_u": {
+     "ToyTrain_s00": -13.5,
+     "ToyTrain_s01": -0.11111111111110858,
+     "ToyTrain_s02": 2.2888888888888888,
+     "gearbox_s00": 14.67777777777778,
+     "gearbox_s01": 1.9555555555555557,
+     "gearbox_s02": -17.68888888888889
+    },
+    "delta_por_semilla": {
+     "411": 3.1388888888888893,
+     "412": -4.4722222222222205,
+     "413": -2.759259259259258,
+     "414": -2.1851851851851833,
+     "415": -4.037037037037038
+    }
+   }
+  }
+ },
+ "A_replica": {
+  "etapa": "(d) A, réplica descriptiva",
+  "hora_lectura": "2026-12-26 19:14:05",
+  "unidades": [
+   "fan_id_00",
+   "fan_id_02",
+   "fan_id_04",
+   "fan_id_06",
+   "pump_id_00",
+   "pump_id_02",
+   "pump_id_04",
+   "pump_id_06",
+   "slider_id_00",
+   "slider_id_02",
+   "slider_id_04",
+   "slider_id_06",
+   "valve_id_00",
+   "valve_id_02",
+   "valve_id_04",
+   "valve_id_06"
+  ],
+  "n": 16,
+  "corridas_nulas": {},
+  "auc_medio": {
+   "B": {
+    "fan_id_00": 70.57777777777778,
+    "fan_id_02": 94.71111111111112,
+    "fan_id_04": 90.11111111111111,
+    "fan_id_06": 99.01111111111112,
+    "pump_id_00": 74.2,
+    "pump_id_02": 41.17777777777778,
+    "pump_id_04": 99.3,
+    "pump_id_06": 78.04444444444445,
+    "slider_id_00": 100.0,
+    "slider_id_02": 95.6888888888889,
+    "slider_id_04": 99.94444444444444,
+    "slider_id_06": 90.85555555555555,
+    "valve_id_00": 91.31111111111112,
+    "valve_id_02": 63.71111111111111,
+    "valve_id_04": 98.55555555555556,
+    "valve_id_06": 80.05555555555556
+   },
+   "C": {
+    "fan_id_00": 46.72222222222222,
+    "fan_id_02": 87.42222222222222,
+    "fan_id_04": 54.97777777777778,
+    "fan_id_06": 89.02222222222223,
+    "pump_id_00": 42.22222222222222,
+    "pump_id_02": 35.94444444444444,
+    "pump_id_04": 56.75555555555555,
+    "pump_id_06": 38.522222222222226,
+    "slider_id_00": 90.8,
+    "slider_id_02": 79.05555555555556,
+    "slider_id_04": 93.34444444444445,
+    "slider_id_06": 79.44444444444444,
+    "valve_id_00": 57.93333333333332,
+    "valve_id_02": 59.18888888888889,
+    "valve_id_04": 68.84444444444443,
+    "valve_id_06": 57.52222222222222
+   },
+   "CN": {
+    "fan_id_00": 44.9,
+    "fan_id_02": 85.71111111111112,
+    "fan_id_04": 59.511111111111106,
+    "fan_id_06": 91.03333333333333,
+    "pump_id_00": 51.088888888888896,
+    "pump_id_02": 31.74444444444444,
+    "pump_id_04": 51.7,
+    "pump_id_06": 43.45555555555556,
+    "slider_id_00": 88.62222222222222,
+    "slider_id_02": 74.95555555555556,
+    "slider_id_04": 93.71111111111111,
+    "slider_id_06": 89.6,
+    "valve_id_00": 47.25555555555555,
+    "valve_id_02": 61.42222222222222,
+    "valve_id_04": 60.35555555555554,
+    "valve_id_06": 56.155555555555566
+   },
+   "A": {
+    "fan_id_00": 47.144444444444446,
+    "fan_id_02": 89.3111111111111,
+    "fan_id_04": 56.966666666666676,
+    "fan_id_06": 83.76666666666667,
+    "pump_id_00": 38.777777777777786,
+    "pump_id_02": 37.766666666666666,
+    "pump_id_04": 51.05555555555556,
+    "pump_id_06": 30.8,
+    "slider_id_00": 92.8,
+    "slider_id_02": 73.32222222222222,
+    "slider_id_04": 86.56666666666666,
+    "slider_id_06": 76.15555555555555,
+    "valve_id_00": 61.28888888888889,
+    "valve_id_02": 59.15555555555555,
+    "valve_id_04": 62.27777777777777,
+    "valve_id_06": 58.6
+   },
+   "C0": {
+    "fan_id_00": 47.08888888888889,
+    "fan_id_02": 88.5,
+    "fan_id_04": 88.72222222222223,
+    "fan_id_06": 85.64444444444443,
+    "pump_id_00": 53.71111111111111,
+    "pump_id_02": 44.83333333333333,
+    "pump_id_04": 97.9,
+    "pump_id_06": 86.07777777777778,
+    "slider_id_00": 79.8111111111111,
+    "slider_id_02": 88.75555555555556,
+    "slider_id_04": 83.44444444444444,
+    "slider_id_06": 53.677777777777784,
+    "valve_id_00": 46.94444444444444,
+    "valve_id_02": 56.7,
+    "valve_id_04": 48.58888888888889,
+    "valve_id_06": 55.955555555555556
+   }
+  },
+  "comparaciones": {
+   "C-B": {
+    "entre_maquinas": {
+     "media": -20.595833333333335,
+     "de": 13.295216426797683,
+     "n": 16,
+     "inf": -27.680354086087533,
+     "sup": -13.511312580579137
+    },
+    "por_semilla": {
+     "media": -20.59583333333333,
+     "de": 3.437672379235675,
+     "n": 5,
+     "inf": -24.864267364249745,
+     "sup": -16.327399302416918
+    },
+    "a_favor": 0,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": -23.855555555555554,
+     "fan_id_02": -7.288888888888891,
+     "fan_id_04": -35.13333333333333,
+     "fan_id_06": -9.988888888888889,
+     "pump_id_00": -31.97777777777778,
+     "pump_id_02": -5.233333333333333,
+     "pump_id_04": -42.544444444444444,
+     "pump_id_06": -39.522222222222226,
+     "slider_id_00": -9.199999999999998,
+     "slider_id_02": -16.633333333333333,
+     "slider_id_04": -6.600000000000003,
+     "slider_id_06": -11.411111111111108,
+     "valve_id_00": -33.37777777777778,
+     "valve_id_02": -4.522222222222224,
+     "valve_id_04": -29.71111111111111,
+     "valve_id_06": -22.53333333333333
+    },
+    "delta_por_semilla": {
+     "411": -20.645833333333332,
+     "412": -19.104166666666664,
+     "413": -18.37152777777778,
+     "414": -26.513888888888886,
+     "415": -18.34375
+    }
+   },
+   "C-A": {
+    "entre_maquinas": {
+     "media": 1.9979166666666672,
+     "de": 3.8981460587660455,
+     "n": 16,
+     "inf": -0.07925874470396277,
+     "sup": 4.075092078037297
+    },
+    "por_semilla": {
+     "media": 1.9979166666666672,
+     "de": 3.5831883180174247,
+     "n": 5,
+     "inf": -2.4511992665998688,
+     "sup": 6.447032599933204
+    },
+    "a_favor": 9,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": -0.4222222222222243,
+     "fan_id_02": -1.8888888888888857,
+     "fan_id_04": -1.9888888888888885,
+     "fan_id_06": 5.25555555555556,
+     "pump_id_00": 3.444444444444443,
+     "pump_id_02": -1.8222222222222215,
+     "pump_id_04": 5.6999999999999975,
+     "pump_id_06": 7.722222222222224,
+     "slider_id_00": -1.9999999999999971,
+     "slider_id_02": 5.7333333333333325,
+     "slider_id_04": 6.777777777777777,
+     "slider_id_06": 3.2888888888888914,
+     "valve_id_00": -3.355555555555557,
+     "valve_id_02": 0.03333333333333286,
+     "valve_id_04": 6.566666666666668,
+     "valve_id_06": -1.0777777777777757
+    },
+    "delta_por_semilla": {
+     "411": 3.0138888888888906,
+     "412": -1.8611111111111107,
+     "413": 1.2118055555555576,
+     "414": 0.055555555555554914,
+     "415": 7.569444444444444
+    }
+   },
+   "C-CN": {
+    "entre_maquinas": {
+     "media": 0.40625000000000033,
+     "de": 5.727779349426806,
+     "n": 16,
+     "inf": -2.645868172850608,
+     "sup": 3.458368172850609
+    },
+    "por_semilla": {
+     "media": 0.4062500000000006,
+     "de": 4.202106946214343,
+     "n": 5,
+     "inf": -4.81135491171631,
+     "sup": 5.623854911716312
+    },
+    "a_favor": 9,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": 1.82222222222222,
+     "fan_id_02": 1.7111111111111086,
+     "fan_id_04": -4.533333333333333,
+     "fan_id_06": -2.0111111111111057,
+     "pump_id_00": -8.866666666666669,
+     "pump_id_02": 4.199999999999999,
+     "pump_id_04": 5.055555555555555,
+     "pump_id_06": -4.933333333333335,
+     "slider_id_00": 2.17777777777778,
+     "slider_id_02": 4.100000000000003,
+     "slider_id_04": -0.3666666666666657,
+     "slider_id_06": -10.155555555555551,
+     "valve_id_00": 10.677777777777777,
+     "valve_id_02": -2.2333333333333343,
+     "valve_id_04": 8.48888888888889,
+     "valve_id_06": 1.3666666666666658
+    },
+    "delta_por_semilla": {
+     "411": -3.0590277777777763,
+     "412": -3.4444444444444438,
+     "413": 5.913194444444445,
+     "414": -1.1215277777777786,
+     "415": 3.7430555555555567
+    }
+   },
+   "C-C0": {
+    "entre_maquinas": {
+     "media": -4.289583333333334,
+     "de": 20.87878773452555,
+     "n": 16,
+     "inf": -15.415103990481711,
+     "sup": 6.835937323815043
+    },
+    "por_semilla": {
+     "media": -4.289583333333333,
+     "de": 4.173097323477987,
+     "n": 5,
+     "inf": -9.471168040896437,
+     "sup": 0.8920013742297712
+    },
+    "a_favor": 8,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": -0.36666666666666714,
+     "fan_id_02": -1.077777777777777,
+     "fan_id_04": -33.74444444444445,
+     "fan_id_06": 3.37777777777778,
+     "pump_id_00": -11.48888888888889,
+     "pump_id_02": -8.88888888888889,
+     "pump_id_04": -41.144444444444446,
+     "pump_id_06": -47.55555555555556,
+     "slider_id_00": 10.98888888888889,
+     "slider_id_02": -9.699999999999998,
+     "slider_id_04": 9.899999999999997,
+     "slider_id_06": 25.76666666666667,
+     "valve_id_00": 10.988888888888889,
+     "valve_id_02": 2.488888888888886,
+     "valve_id_04": 20.255555555555553,
+     "valve_id_06": 1.5666666666666687
+    },
+    "delta_por_semilla": {
+     "411": -5.541666666666664,
+     "412": -4.208333333333334,
+     "413": -2.7048611111111085,
+     "414": -10.218750000000002,
+     "415": 1.2256944444444429
+    }
+   },
+   "CN-B": {
+    "entre_maquinas": {
+     "media": -21.002083333333335,
+     "de": 14.932185371854443,
+     "n": 16,
+     "inf": -28.958883264596707,
+     "sup": -13.045283402069963
+    },
+    "por_semilla": {
+     "media": -21.002083333333335,
+     "de": 4.225867481392809,
+     "n": 5,
+     "inf": -26.2491908461588,
+     "sup": -15.75497582050787
+    },
+    "a_favor": 0,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": -25.677777777777777,
+     "fan_id_02": -9.0,
+     "fan_id_04": -30.6,
+     "fan_id_06": -7.977777777777783,
+     "pump_id_00": -23.111111111111107,
+     "pump_id_02": -9.433333333333334,
+     "pump_id_04": -47.6,
+     "pump_id_06": -34.58888888888889,
+     "slider_id_00": -11.377777777777776,
+     "slider_id_02": -20.733333333333334,
+     "slider_id_04": -6.233333333333337,
+     "slider_id_06": -1.255555555555557,
+     "valve_id_00": -44.05555555555555,
+     "valve_id_02": -2.28888888888889,
+     "valve_id_04": -38.2,
+     "valve_id_06": -23.9
+    },
+    "delta_por_semilla": {
+     "411": -17.586805555555557,
+     "412": -15.659722222222223,
+     "413": -24.28472222222222,
+     "414": -25.39236111111111,
+     "415": -22.086805555555557
+    }
+   },
+   "A-B": {
+    "entre_maquinas": {
+     "media": -22.59375,
+     "de": 14.636003282255347,
+     "n": 16,
+     "inf": -30.39272563619364,
+     "sup": -14.794774363806363
+    },
+    "por_semilla": {
+     "media": -22.59375,
+     "de": 4.051348357603983,
+     "n": 5,
+     "inf": -27.624163399818812,
+     "sup": -17.563336600181188
+    },
+    "a_favor": 0,
+    "necesarias": 12,
+    "delta_u": {
+     "fan_id_00": -23.43333333333333,
+     "fan_id_02": -5.400000000000006,
+     "fan_id_04": -33.144444444444446,
+     "fan_id_06": -15.244444444444449,
+     "pump_id_00": -35.422222222222224,
+     "pump_id_02": -3.4111111111111123,
+     "pump_id_04": -48.24444444444445,
+     "pump_id_06": -47.24444444444445,
+     "slider_id_00": -7.2,
+     "slider_id_02": -22.366666666666664,
+     "slider_id_04": -13.37777777777778,
+     "slider_id_06": -14.7,
+     "valve_id_00": -30.02222222222222,
+     "valve_id_02": -4.555555555555557,
+     "valve_id_04": -36.27777777777778,
+     "valve_id_06": -21.455555555555556
+    },
+    "delta_por_semilla": {
+     "411": -23.65972222222222,
+     "412": -17.243055555555557,
+     "413": -19.583333333333336,
+     "414": -26.569444444444446,
+     "415": -25.913194444444443
+    }
+   }
+  }
+ }
+}
